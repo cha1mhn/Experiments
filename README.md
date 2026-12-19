@@ -1,5 +1,5 @@
 # Experiments
-Claude Testing Environment - Connected to Claude Opus
+RevOps tools and experiments — pipeline, forecasting and CRM data, built against HubSpot with Claude.
 
 ## Projects
 
