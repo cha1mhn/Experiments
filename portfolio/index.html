@@ -13,7 +13,7 @@
 <style>
 /* rust and teal sit opposite each other on the wheel: rust carries the work,
    teal carries everything you can click through to. */
-:root{ --halo:rgba(70,70,80,.30); --bg:#FFFFFF; --ink:#101012; --dim:#87878E; --line:#EAEAE6; --ac:#B8461F; --ac2:#12707E; }
+:root{ --halo:rgba(70,70,80,.30); --bg:#FFFFFF; --ink:#3A3A3F; --dim:#87878E; --line:#EAEAE6; --ac:#B8461F; --ac2:#12707E; }
 :root[data-theme="dark"]{ --halo:rgba(200,200,210,.16); --bg:#0C0C0D; --ink:#ECECEA; --dim:#7A7A82; --line:#222225; --ac:#F08A5D; --ac2:#5CC2CE; }
 @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){ --halo:rgba(200,200,210,.16); --bg:#0C0C0D; --ink:#ECECEA; --dim:#7A7A82; --line:#222225; --ac:#F08A5D; --ac2:#5CC2CE; } }
 @media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important} }
@@ -32,7 +32,7 @@ a{color:inherit;text-decoration:none}
 
 /* header: a wordmark and two icons, nothing else */
 .top{display:flex;align-items:center;gap:16px;padding:18px 0}
-.top .nm{font-weight:500;font-size:17px;letter-spacing:-.02em}
+.top .nm{font-weight:400;font-size:17px;letter-spacing:-.02em}
 .top nav{margin-left:auto;display:flex;align-items:center;gap:14px}
 .top nav a,.top button{position:relative;color:var(--dim);font:inherit;font-size:14px;background:none;border:0;padding:0;cursor:pointer;transition:color .25s,transform .35s}
 .top nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-3px;height:1px;background:var(--ac2);transition:right .3s cubic-bezier(.22,1,.36,1)}
@@ -47,7 +47,7 @@ a{color:inherit;text-decoration:none}
 .hero img.me{width:88px;height:88px;border-radius:50%;display:block;object-fit:cover;margin-bottom:24px;
              box-shadow:0 0 0 1px var(--line),0 12px 30px -8px var(--halo);transition:transform .5s cubic-bezier(.22,1,.36,1)}
 .hero img.me:hover{transform:scale(1.04) rotate(-2deg)}
-.lede{font-size:clamp(22px,3vw,26px);font-weight:400;line-height:1.3;letter-spacing:-.022em;
+.lede{font-size:clamp(22px,3vw,26px);font-weight:300;line-height:1.3;letter-spacing:-.022em;
       max-width:30ch;text-wrap:balance;margin:0 0 12px}
 .sub{color:var(--dim);font-size:16px;line-height:1.5;letter-spacing:-.011em;max-width:44ch}
 
@@ -102,13 +102,17 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:clamp(64px,9vh,88px) 0
 .loc::before{content:"";width:3px;height:3px;border-radius:50%;background:var(--line);margin-right:7px}
 .lt{font-variant-numeric:tabular-nums;opacity:.8}
 .loc svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.tools-lbl{align-self:flex-start;color:var(--dim);font-size:13px;line-height:28px;margin-right:6px}
-.stg{display:flex;flex-direction:column;gap:6px}
-.stg .ch{display:flex;gap:8px}
-.stg small{color:var(--dim);font-size:11px;letter-spacing:.01em;opacity:.85}
+.tools-lbl{color:var(--dim);font-size:13px;margin-bottom:14px}
+.stg{display:flex;gap:12px;align-items:flex-start}
+.stg b{display:block;font-weight:400;font-size:14.5px;letter-spacing:-.011em;line-height:28px}
+.stg span.d{display:block;color:var(--dim);font-size:13px;line-height:1.35;margin-top:-2px}
+.also{display:flex;gap:8px;align-items:center;margin-top:18px;color:var(--dim);font-size:13px}
+.also .tool{margin:0}
 
 /* tools: same chip language as the org logos, one size down */
-.tools{display:flex;gap:8px 22px;flex-wrap:wrap;margin-top:32px;align-items:flex-start}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin-top:36px}
+.tools-lbl,.also{grid-column:1/-1;margin:0}
+.tools-lbl{margin-bottom:-4px}
 .tool{width:28px;height:28px;border-radius:20%;overflow:hidden;flex:none;position:relative;
       background:#fff;border:1px solid var(--line);
       transition:transform .25s cubic-bezier(.22,1,.36,1),border-color .25s}
@@ -187,8 +191,7 @@ footer{margin-top:clamp(64px,9vh,88px)}
   main{padding:8px 0 80px}
   .hero img.me{width:76px;height:76px}
   .loc::before{display:none}                    /* the dot would start a wrapped line */
-  .tools{gap:12px 16px}
-  .stg .ch{gap:6px}
+  .tools{grid-template-columns:1fr}
   .tool{width:26px;height:26px}
   .tools-lbl{margin-right:2px}
   .hd,.links div{flex-wrap:wrap;gap:0 12px}
@@ -273,15 +276,14 @@ const WORK = [
 
 // n is omitted where the brand is unconfirmed: those chips get no tooltip
 // and no alt text, rather than labelling a logo wrongly
-// s is the buyer-journey stage. Only tools whose role is certain are staged;
-// the rest sit at the end with no label.
+// d says what the tool does in my setup. Unconfirmed brands get no name or note.
 const TOOLS = [
-  { n:'Clay',        f:'clay',         s:'Awareness'     },
-  { n:'HubSpot',     f:'hubspot',      s:'Consideration' },
-  { n:'Zapier',      f:'zapier',       s:'Consideration' },
-  { n:'HockeyStack', f:'hockeystack',  s:'Decision'      },
-  { n:'Claude',      f:'claude',       s:'Throughout'    },
-  { n:'Default',     f:'default'       },
+  { n:'Clay',        f:'clay',        d:'Prospecting and enrichment'              },
+  { n:'HubSpot',     f:'hubspot',     d:'CRM, routing, workflows and reporting'   },
+  { n:'Zapier',      f:'zapier',      d:'Automation between systems'              },
+  { n:'HockeyStack', f:'hockeystack', d:'Attribution and funnel analytics'        },
+  { n:'Claude',      f:'claude',      d:'The AI layer: scoring, summaries, drafts' },
+  { n:'Default',     f:'default',     d:'Inbound routing and scheduling'          },
   {                  f:'tool-arcs'     },
   {                  f:'tool-nodes'    },
   {                  f:'tool-asterisk' }
@@ -334,17 +336,11 @@ document.getElementById('work').innerHTML = WORK.map(w => `
     <div class="body"><div class="body-in"><p>${esc(w.note)}</p></div></div>
   </div>`).join('');
 
-const toolChip = t => `<span class="tool"${t.n ? ` data-tip="${esc(t.n)}"` : ''}><img src="tools/${esc(t.f)}.png"
-    alt="${t.n ? esc(t.n) : ''}" width="28" height="28" loading="lazy" /></span>`;
-const stages = [];
-TOOLS.forEach(t => {
-  const k = t.s || '';
-  let g = stages.find(x => x.k === k);
-  if (!g) stages.push(g = { k, items: [] });
-  g.items.push(t);
-});
+const toolChip = t => `<span class="tool"><img src="tools/${esc(t.f)}.png" alt="" width="28" height="28" loading="lazy" /></span>`;
+const named = TOOLS.filter(t => t.d), rest = TOOLS.filter(t => !t.d);
 document.getElementById('tools').innerHTML = '<span class="tools-lbl">Stack</span>' +
-  stages.map(g => `<div class="stg"><div class="ch">${g.items.map(toolChip).join('')}</div>${g.k ? `<small>${esc(g.k)}</small>` : ''}</div>`).join('');
+  named.map(t => `<div class="stg">${toolChip(t)}<div><b>${esc(t.n)}</b><span class="d">${esc(t.d)}</span></div></div>`).join('') +
+  `<div class="also">Also${rest.map(toolChip).join('')}</div>`;
 
 const repoUrl = `https://github.com/${GH_USER}/${GH_REPO}`;
 
