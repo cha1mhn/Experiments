@@ -21,13 +21,6 @@ A full-stack revenue operations forecasting tool with HubSpot CRM integration.
 Embeds directly into HubSpot as a CRM Card. Supports weighted pipeline, forecast
 categories, historical win-rate, and trend-based forecasting methods.
 
-## Automation
-
-[`.github/workflows/portfolio-projects.yml`](./.github/workflows/portfolio-projects.yml)
-runs weekly, finds any new top-level project directory, and adds a card for it
-to the portfolio at [chaimohan.xyz](https://chaimohan.xyz). See
-[portfolio/scripts/AGENT.md](./portfolio/scripts/AGENT.md).
-
 ## Claude Code mods
 
 [`.claude/settings.json`](./.claude/settings.json) loads the
