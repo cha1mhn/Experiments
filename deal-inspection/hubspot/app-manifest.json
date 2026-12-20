@@ -1,0 +1,18 @@
+{
+  "name": "Deal Inspection",
+  "description": "Shows, on the deal record, whether the six deal-inspection questions are supported by evidence. Read-only: this app never writes to a record.",
+  "version": "1.0.0",
+  "scopes": [
+    "crm.objects.deals.read",
+    "crm.objects.contacts.read",
+    "crm.objects.owners.read",
+    "crm.pipelines.read",
+    "sales-email-read"
+  ],
+  "redirectUrls": ["https://YOUR_BACKEND_URL/auth/callback"],
+  "extensions": {
+    "crm": {
+      "cards": [{ "file": "crm-card.json" }]
+    }
+  }
+}

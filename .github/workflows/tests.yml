@@ -1,0 +1,56 @@
+name: Tests
+
+# Runs each project's own test suite on every pull request, so a green check
+# on a PR means something. Before this existed the only check on the repo was
+# Vercel's preview deploy, which says nothing about whether the code works.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: ${{ matrix.project }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false        # one project's failure shouldn't hide another's
+      matrix:
+        # Only projects that have tests — jest and `node --test` both exit
+        # non-zero on "no tests found", so listing a project before it has any
+        # turns the check red.
+        project:
+          - deal-inspection/backend
+          - forecast-variance-explainer/backend
+          - revops-forecasting-tool/backend
+
+    defaults:
+      run:
+        working-directory: ${{ matrix.project }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: ${{ matrix.project }}/package-lock.json
+
+      - run: npm ci
+
+      - run: npm test
+        env:
+          # Belt and braces: the test suites stub every network call, and a
+          # key present in the environment must never turn a unit test into a
+          # live API call that costs money and flakes.
+          ANTHROPIC_API_KEY: ''
+          HUBSPOT_ACCESS_TOKEN: ''

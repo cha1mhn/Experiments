@@ -1,0 +1,13 @@
+{
+  "period": "2026-Q1",
+  "generatedAt": "2026-02-09T08:00:00Z",
+  "deals": [
+    { "id": "101", "name": "Northwind Traders", "amount": 240000, "stageProbability": 0.9, "stageName": "Contract Sent", "closeDate": "2026-03-20", "ownerName": "Priya Raman" },
+    { "id": "102", "name": "Initech", "amount": 180000, "stageProbability": 0.4, "stageName": "Discovery", "closeDate": "2026-04-18", "ownerName": "Tom Byrne" },
+    { "id": "103", "name": "Globex", "amount": 300000, "stageProbability": 0.3, "stageName": "Discovery", "closeDate": "2026-03-28", "ownerName": "Priya Raman" },
+    { "id": "104", "name": "Soylent Corp", "amount": 95000, "stageProbability": 1, "stageName": "Closed Won", "closeDate": "2026-02-27", "ownerName": "Dana Okafor" },
+    { "id": "105", "name": "Hooli", "amount": 310000, "stageProbability": 0.5, "stageName": "Proposal", "closeDate": "2026-03-31", "ownerName": "Tom Byrne" },
+    { "id": "107", "name": "Massive Dynamic", "amount": 275000, "stageProbability": 0.4, "stageName": "Proposal", "closeDate": "2026-03-25", "ownerName": "Priya Raman" },
+    { "id": "108", "name": "Stark Industries", "amount": 48000, "stageProbability": 0.2, "stageName": "Qualification", "closeDate": "2026-03-10", "ownerName": "Dana Okafor" }
+  ]
+}

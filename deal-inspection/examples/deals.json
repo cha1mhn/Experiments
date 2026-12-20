@@ -1,0 +1,278 @@
+{
+  "deals": [
+    {
+      "id": "1001",
+      "name": "Northwind — platform rollout",
+      "amount": 180000,
+      "currency": "USD",
+      "stage": "contractsent",
+      "stageLabel": "Contract Sent",
+      "stageOrder": 4,
+      "stageProbability": 0.9,
+      "closeDate": "2027-01-06",
+      "createdAt": "2026-09-14T01:42:15.534Z",
+      "stageEnteredAt": "2026-12-10T01:42:15.534Z",
+      "ownerId": "1",
+      "ownerName": "Dana Okafor",
+      "pipeline": "default",
+      "closeDateHistory": [
+        {
+          "value": "2027-01-06",
+          "changedAt": "2026-11-09T01:42:15.534Z"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "c1",
+          "name": "Marcus Vale",
+          "email": "marcus@northwind.test",
+          "jobTitle": "Chief Financial Officer",
+          "isPrimary": true
+        },
+        {
+          "id": "c2",
+          "name": "Priya Raman",
+          "email": "priya@northwind.test",
+          "jobTitle": "Head of Operations",
+          "isPrimary": false
+        }
+      ],
+      "activities": [
+        {
+          "id": "a1",
+          "type": "meeting",
+          "timestamp": "2026-12-13T01:42:15.534Z",
+          "direction": "inbound",
+          "subject": "Commercial review",
+          "body": "Marcus walked through the numbers. He said: \"We are paying for three systems that do one job, and it is costing us about 40,000 a quarter in licences alone.\" Agreed the proposed single-platform approach is the right shape. Priya confirmed procurement needs legal sign-off then CFO approval, in that order, and that she can have legal done by the end of next week.",
+          "contactIds": [
+            "c1",
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a2",
+          "type": "email",
+          "timestamp": "2026-12-17T01:42:15.534Z",
+          "direction": "inbound",
+          "subject": "Re: contract",
+          "body": "Thanks — legal have it now. Expect comments Thursday.",
+          "contactIds": [
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a3",
+          "type": "meeting",
+          "timestamp": "2026-12-24T01:42:15.534Z",
+          "direction": null,
+          "subject": "Legal redlines",
+          "body": "",
+          "contactIds": [
+            "c1",
+            "c2"
+          ],
+          "ownerId": "1"
+        }
+      ]
+    },
+    {
+      "id": "1002",
+      "name": "Halcyon Data — expansion",
+      "amount": 95000,
+      "currency": "USD",
+      "stage": "decisionmakerboughtin",
+      "stageLabel": "Decision Maker Bought-In",
+      "stageOrder": 3,
+      "stageProbability": 0.8,
+      "closeDate": "2027-01-09",
+      "createdAt": "2026-08-21T01:42:15.534Z",
+      "stageEnteredAt": "2026-10-28T01:42:15.534Z",
+      "ownerId": "2",
+      "ownerName": "Tom Reyes",
+      "pipeline": "default",
+      "closeDateHistory": [
+        {
+          "value": "2026-11-09",
+          "changedAt": "2026-08-31T01:42:15.534Z"
+        },
+        {
+          "value": "2026-12-07",
+          "changedAt": "2026-11-04T01:42:15.534Z"
+        },
+        {
+          "value": "2027-01-09",
+          "changedAt": "2026-12-11T01:42:15.534Z"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "c3",
+          "name": "Elena Brandt",
+          "email": "elena@halcyon.test",
+          "jobTitle": "VP Engineering",
+          "isPrimary": true
+        }
+      ],
+      "activities": [
+        {
+          "id": "a4",
+          "type": "call",
+          "timestamp": "2026-11-23T01:42:15.534Z",
+          "direction": "outbound",
+          "subject": "Check-in",
+          "body": "Left voicemail. Elena still keen in principle, waiting on budget cycle.",
+          "contactIds": [
+            "c3"
+          ],
+          "ownerId": "2"
+        },
+        {
+          "id": "a5",
+          "type": "note",
+          "timestamp": "2026-12-12T01:42:15.534Z",
+          "direction": "internal",
+          "subject": "Forecast note",
+          "body": "Confident this lands this quarter.",
+          "contactIds": [],
+          "ownerId": "2"
+        }
+      ]
+    },
+    {
+      "id": "1003",
+      "name": "Pallas Group — pilot",
+      "amount": 42000,
+      "currency": "USD",
+      "stage": "qualifiedtobuy",
+      "stageLabel": "Qualified To Buy",
+      "stageOrder": 1,
+      "stageProbability": 0.4,
+      "closeDate": "2026-12-31",
+      "createdAt": "2026-11-16T01:42:15.534Z",
+      "stageEnteredAt": "2026-11-29T01:42:15.534Z",
+      "ownerId": "1",
+      "ownerName": "Dana Okafor",
+      "pipeline": "default",
+      "closeDateHistory": [
+        {
+          "value": "2026-12-31",
+          "changedAt": "2026-11-19T01:42:15.534Z"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "c4",
+          "name": "Jo Kim",
+          "email": "jo@pallas.test",
+          "jobTitle": "Operations Analyst",
+          "isPrimary": true
+        },
+        {
+          "id": "c5",
+          "name": "Sam Doyle",
+          "email": "sam@pallas.test",
+          "jobTitle": "Project Coordinator",
+          "isPrimary": false
+        }
+      ],
+      "activities": [
+        {
+          "id": "a6",
+          "type": "meeting",
+          "timestamp": "2026-12-15T01:42:15.534Z",
+          "direction": "inbound",
+          "subject": "Demo",
+          "body": "Jo ran through the current workflow. Lots of interest in the reporting. No budget conversation yet — Jo said she would \"need to see what the team thinks before taking it anywhere\".",
+          "contactIds": [
+            "c4",
+            "c5"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a7",
+          "type": "meeting",
+          "timestamp": "2026-12-28T01:42:15.534Z",
+          "direction": null,
+          "subject": "Team walkthrough",
+          "body": "",
+          "contactIds": [
+            "c4"
+          ],
+          "ownerId": "1"
+        }
+      ]
+    },
+    {
+      "id": "1004",
+      "name": "Cobalt Industries — renewal uplift",
+      "amount": 260000,
+      "currency": "USD",
+      "stage": "presentationscheduled",
+      "stageLabel": "Presentation Scheduled",
+      "stageOrder": 2,
+      "stageProbability": 0.6,
+      "closeDate": "2026-12-28",
+      "createdAt": "2026-07-22T01:42:15.534Z",
+      "stageEnteredAt": "2026-10-09T01:42:15.534Z",
+      "ownerId": "2",
+      "ownerName": "Tom Reyes",
+      "pipeline": "default",
+      "closeDateHistory": [
+        {
+          "value": "2026-11-29",
+          "changedAt": "2026-08-01T01:42:15.534Z"
+        },
+        {
+          "value": "2026-12-28",
+          "changedAt": "2026-11-19T01:42:15.534Z"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "c6",
+          "name": "Ray Oduya",
+          "email": "ray@cobalt.test",
+          "jobTitle": "Procurement Manager",
+          "isPrimary": true
+        }
+      ],
+      "activities": [
+        {
+          "id": "a8",
+          "type": "email",
+          "timestamp": "2026-11-11T01:42:15.534Z",
+          "direction": "outbound",
+          "subject": "Proposal attached",
+          "body": "Sending the uplift proposal as discussed.",
+          "contactIds": [
+            "c6"
+          ],
+          "ownerId": "2"
+        }
+      ]
+    },
+    {
+      "id": "1005",
+      "name": "Vessel Co — new business",
+      "amount": 15000,
+      "currency": "USD",
+      "stage": "appointmentscheduled",
+      "stageLabel": "Appointment Scheduled",
+      "stageOrder": 0,
+      "stageProbability": 0.2,
+      "closeDate": "2027-01-13",
+      "createdAt": "2026-12-08T01:42:15.534Z",
+      "stageEnteredAt": "2026-12-08T01:42:15.534Z",
+      "ownerId": "1",
+      "ownerName": "Dana Okafor",
+      "pipeline": "default",
+      "closeDateHistory": [],
+      "contacts": [],
+      "activities": []
+    }
+  ]
+}

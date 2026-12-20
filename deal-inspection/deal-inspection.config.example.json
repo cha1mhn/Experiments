@@ -1,0 +1,42 @@
+{
+  "_comment": "Copy to deal-inspection.config.json and change what your business needs. Every key is optional — anything you leave out keeps the default in backend/src/config.js.",
+
+  "materiality": {
+    "scope": "open-this-quarter",
+    "minAmount": 0,
+    "maxDeals": 500
+  },
+
+  "thresholds": {
+    "buyerActivityStaleDays": 14,
+    "seniorContactStaleDays": 30,
+    "nextMeetingMaxDaysOut": 45,
+    "closeDatePushLimit": 1,
+    "minEngagedContacts": 2,
+    "stageAgeDays": {
+      "default": 45,
+      "appointmentscheduled": 21,
+      "qualifiedtobuy": 30,
+      "presentationscheduled": 30,
+      "decisionmakerboughtin": 21,
+      "contractsent": 14
+    },
+    "lateStageOrder": 3,
+    "lateStageCloseWindowDays": 30
+  },
+
+  "decisionMaker": {
+    "minTier": "leader"
+  },
+
+  "ai": {
+    "enabled": true,
+    "triggerBelowEvidenceScore": 3,
+    "alwaysAboveAmount": null
+  },
+
+  "review": {
+    "flagAtOrBelowRatio": 0.67,
+    "maxDealsInPack": 25
+  }
+}

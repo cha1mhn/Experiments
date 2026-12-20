@@ -1,0 +1,18 @@
+{
+  "title": "Deal Inspection",
+  "fetch": {
+    "targetUrl": "https://YOUR_BACKEND_URL/api/card/deal",
+    "objectTypes": [
+      {
+        "name": "deals",
+        "propertiesToSend": ["dealstage", "closedate", "amount", "hubspot_owner_id"]
+      }
+    ]
+  },
+  "display": {
+    "properties": [
+      { "name": "Verdict", "label": "Verdict", "dataType": "STRING" }
+    ]
+  },
+  "actions": []
+}
