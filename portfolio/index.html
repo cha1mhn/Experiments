@@ -104,11 +104,11 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:56px 0 2px;letter-spac
 /* tooltip only on pointer devices: a nowrap absolute pseudo-element counts
    toward document scrollWidth even at zero opacity */
 @media (hover:hover) and (pointer:fine){
-  .tool::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 7px);
+  .tool[data-tip]::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 7px);
     transform:translateX(-50%) translateY(3px);white-space:nowrap;
     background:var(--ink);color:var(--bg);font-size:11.5px;padding:4px 8px;border-radius:5px;
     opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:5}
-  .tool:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+  .tool[data-tip]:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
 }
 
 /* projects: the repo, then what lives inside it */
@@ -216,13 +216,18 @@ const WORK = [
     note:"Early days. Marketing first, then product." }
 ];
 
+// n is omitted where the brand is unconfirmed: those chips get no tooltip
+// and no alt text, rather than labelling a logo wrongly
 const TOOLS = [
-  { n:'HubSpot',     f:'hubspot'     },
-  { n:'Claude',      f:'claude'      },
-  { n:'Clay',        f:'clay'        },
-  { n:'Zapier',      f:'zapier'      },
-  { n:'Default',     f:'default'     },
-  { n:'HockeyStack', f:'hockeystack' }
+  { n:'HubSpot',     f:'hubspot'       },
+  { n:'Claude',      f:'claude'        },
+  { n:'Clay',        f:'clay'          },
+  { n:'Zapier',      f:'zapier'        },
+  { n:'Default',     f:'default'       },
+  { n:'HockeyStack', f:'hockeystack'   },
+  {                  f:'tool-arcs'     },
+  {                  f:'tool-nodes'    },
+  {                  f:'tool-asterisk' }
 ];
 
 const GH_USER = 'cha1mhn';
@@ -259,8 +264,8 @@ document.getElementById('work').innerHTML = WORK.map(w => `
   </div>`).join('');
 
 document.getElementById('tools').innerHTML = TOOLS.map(t =>
-  `<span class="tool" data-tip="${esc(t.n)}"><img src="tools/${esc(t.f)}.png"
-    alt="${esc(t.n)}" width="28" height="28" loading="lazy" /></span>`).join('');
+  `<span class="tool"${t.n ? ` data-tip="${esc(t.n)}"` : ''}><img src="tools/${esc(t.f)}.png"
+    alt="${t.n ? esc(t.n) : ''}" width="28" height="28" loading="lazy" /></span>`).join('');
 
 const repoUrl = `https://github.com/${GH_USER}/${GH_REPO}`;
 document.getElementById('repos').innerHTML =
