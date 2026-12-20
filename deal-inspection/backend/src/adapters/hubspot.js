@@ -256,6 +256,7 @@ function toActivity(e, type) {
     body: stripHtml(p.hs_meeting_body || p.hs_call_body || p.hs_email_text || p.hs_note_body || p.hs_task_body || ''),
     contactIds: [],
     ownerId: p.hubspot_owner_id || null,
+    status: p.hs_task_status || null,
   };
 }
 

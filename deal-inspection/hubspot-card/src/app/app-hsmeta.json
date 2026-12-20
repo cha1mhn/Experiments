@@ -1,0 +1,20 @@
+{
+  "uid": "deal-health-app",
+  "type": "app",
+  "config": {
+    "name": "Deal Health",
+    "description": "Shows how a deal is behaving, not just what its properties say, and what to do next. Read-only.",
+    "distribution": "private",
+    "auth": {
+      "type": "static",
+      "requiredScopes": ["crm.objects.deals.read"],
+      "optionalScopes": [],
+      "conditionallyRequiredScopes": []
+    },
+    "permittedUrls": {
+      "fetch": ["https://YOUR_BACKEND_URL"],
+      "iframe": [],
+      "img": []
+    }
+  }
+}

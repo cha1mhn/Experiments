@@ -1,0 +1,39 @@
+{
+  "deals": [
+    {
+      "id": "d1",
+      "name": "Acme – Plan",
+      "stage": "presentationscheduled",
+      "stageLabel": "Presentation Scheduled",
+      "stageOrder": 2,
+      "stageProbability": 0.6,
+      "createdAt": "2026-10-21T12:00:00.000Z",
+      "closeDate": "2027-01-19T12:00:00.000Z",
+      "stageEnteredAt": "2026-12-15T12:00:00.000Z",
+      "ownerName": "Dev Patel",
+      "contacts": [
+        {
+          "id": "c1",
+          "name": "Pat Lee",
+          "email": "pat@acme.test",
+          "jobTitle": "Director",
+          "isPrimary": true
+        }
+      ],
+      "activities": [
+        {
+          "id": "a1",
+          "type": "email",
+          "timestamp": "2026-12-18T12:00:00.000Z",
+          "direction": "inbound",
+          "subject": "Re",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": null
+        }
+      ]
+    }
+  ]
+}

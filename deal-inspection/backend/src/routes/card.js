@@ -5,6 +5,7 @@ const { loadConfig } = require('../config');
 const { createAdapter } = require('../adapters');
 const { inspectDeal, isFlagged } = require('../engine/inspect');
 const { QUESTIONS } = require('../engine/questions');
+const { assessHealth } = require('../engine/health');
 const { logger } = require('../utils/logger');
 
 const router = express.Router();
@@ -43,6 +44,35 @@ router.get('/deal', async (req, res) => {
         properties: [{ label: 'Error', dataType: 'STRING', value: err.message.slice(0, 200) }],
       }],
     });
+  }
+});
+
+/**
+ * Deal health for the UI-extension card: JSON built for charts, not the legacy
+ * property-row payload. Read-only.
+ *
+ * DEAL_HEALTH_FILE=path/to/deals.json serves the same endpoint from a file, so
+ * the card can be built and demoed with no HubSpot token.
+ */
+router.get('/health', async (req, res) => {
+  const dealId = String(req.query.dealId || req.query.associatedObjectId || '');
+  if (!dealId) return res.status(400).json({ error: 'dealId is required' });
+
+  try {
+    const config = loadConfig();
+    const file = process.env.DEAL_HEALTH_FILE;
+    const adapter = file ? createAdapter('file', { path: file }) : createAdapter('hubspot');
+    const now = process.env.DEAL_HEALTH_NOW ? new Date(process.env.DEAL_HEALTH_NOW) : new Date();
+    const deals = await adapter.fetchDeals(
+      { ...config.materiality, scope: 'all', minAmount: 0, stages: null, maxDeals: file ? 500 : 1, dealIds: [dealId] },
+      now,
+    );
+    const deal = deals.find((d) => d.id === dealId);
+    if (!deal) return res.status(404).json({ error: `deal ${dealId} not found or not readable` });
+    res.json(assessHealth(deal, config, now));
+  } catch (err) {
+    logger.error('health failed', { dealId, error: err.message });
+    res.status(502).json({ error: 'deal health unavailable', detail: err.message.slice(0, 200) });
   }
 });
 

@@ -224,6 +224,38 @@ graded into a field their manager filters on.
 | `GET /api/inspection/pipeline` | the whole inspected pipeline as JSON |
 | `GET /api/inspection/pipeline?format=markdown` | the review pack |
 | `GET /api/inspection/questions` | the six questions and their sources |
+| `GET /api/card/health?dealId=123` | deal health, chart data and next best actions (see below) |
+
+## The deal health card
+
+The inspection card above can only show property rows. The health card
+([`hubspot-card/`](./hubspot-card/)) is a React UI extension that charts how
+the deal is *behaving* and tells the rep what to do next.
+
+For one deal it returns, and draws:
+
+- **A 0-100 health score** from six dimensions: recency, momentum, buyer
+  response, buyer coverage, next step, close-date confidence. Each carries the
+  evidence line behind it. A dimension with nothing to measure is `unknown` and
+  leaves the score rather than counting as a fail.
+- **CRM says vs behaviour says**: the stage probability next to a
+  health-adjusted one, with expected value and value at risk.
+- **Up to four next best actions**, ranked now / this week / soon, each with the
+  fault it answers and, where useful, an email draft or call talk track. Plain
+  rules, no model call, so the same deal gives the same answer twice. Rules
+  live in `backend/src/engine/actions.js`.
+- **Ten weeks of momentum**: stacked activity by type with buyer replies
+  overlaid.
+
+```bash
+node examples/generate-health.js                                   # six sample deals
+cd backend && DEAL_HEALTH_FILE=../examples/health-deals.json npm start
+node ../hubspot-card/preview/build.js                               # static layout preview
+```
+
+Open `hubspot-card/preview/preview.html` to see all six. The card itself is
+written but has **not yet been uploaded to a HubSpot portal**: see
+[`hubspot-card/README.md`](./hubspot-card/README.md) for what to verify first.
 
 ## Using it
 

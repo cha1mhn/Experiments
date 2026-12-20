@@ -24,6 +24,7 @@
  * @property {string|null} body         Plain text. Used only by the AI layer.
  * @property {string[]}    contactIds   Buyer-side participants.
  * @property {string|null} ownerId      Seller-side owner who logged it.
+ * @property {string|null} status       Tasks only: 'COMPLETED' or an open state.
  *
  * @typedef {Object} FieldChange
  * @property {string} value

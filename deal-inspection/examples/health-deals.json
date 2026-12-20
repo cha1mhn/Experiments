@@ -1,0 +1,789 @@
+{
+  "deals": [
+    {
+      "currency": "USD",
+      "pipeline": "default",
+      "closeDateHistory": [],
+      "stageHistory": [],
+      "url": null,
+      "isClosed": false,
+      "isWon": false,
+      "id": "383328711378",
+      "name": "Agnotic – Enterprise Rollout",
+      "amount": 42000,
+      "stage": "decisionmakerboughtin",
+      "stageLabel": "Decision Maker Bought In",
+      "stageOrder": 3,
+      "stageProbability": 0.8,
+      "closeDate": "2027-01-15",
+      "createdAt": "2026-10-13T13:40:39.245Z",
+      "stageEnteredAt": "2026-12-09T13:40:39.245Z",
+      "ownerId": "1",
+      "ownerName": "Maya Chen",
+      "contacts": [
+        {
+          "id": "c1",
+          "name": "Bahubali Magadum",
+          "jobTitle": "Founder | CTO",
+          "email": "bahubali@agnotic.com",
+          "isPrimary": true
+        },
+        {
+          "id": "c2",
+          "name": "Sri Harsha",
+          "jobTitle": "Head of IT",
+          "email": "sri@agnotic.com",
+          "isPrimary": false
+        }
+      ],
+      "activities": [
+        {
+          "id": "a1",
+          "type": "email",
+          "timestamp": "2026-10-15T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Intro: Agnotic rollout scope",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a2",
+          "type": "call",
+          "timestamp": "2026-10-16T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Discovery call",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a3",
+          "type": "email",
+          "timestamp": "2026-10-23T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Re: Intro",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a4",
+          "type": "email",
+          "timestamp": "2026-10-31T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Security questionnaire",
+          "body": null,
+          "contactIds": [
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a5",
+          "type": "email",
+          "timestamp": "2026-11-06T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Re: Security questionnaire",
+          "body": null,
+          "contactIds": [
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a6",
+          "type": "meeting",
+          "timestamp": "2026-11-14T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Security and architecture review",
+          "body": null,
+          "contactIds": [
+            "c1",
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a7",
+          "type": "email",
+          "timestamp": "2026-11-21T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "SOC 2 evidence",
+          "body": null,
+          "contactIds": [
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a8",
+          "type": "email",
+          "timestamp": "2026-11-23T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Re: SOC 2 evidence",
+          "body": null,
+          "contactIds": [
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a9",
+          "type": "meeting",
+          "timestamp": "2026-12-01T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Executive demo",
+          "body": null,
+          "contactIds": [
+            "c1",
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a10",
+          "type": "email",
+          "timestamp": "2026-12-08T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Pricing recap",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a11",
+          "type": "email",
+          "timestamp": "2026-12-09T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Budget confirmed",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a12",
+          "type": "call",
+          "timestamp": "2026-12-14T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Contract scoping",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a13",
+          "type": "email",
+          "timestamp": "2026-12-17T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Re: Contract scoping",
+          "body": null,
+          "contactIds": [
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a14",
+          "type": "email",
+          "timestamp": "2026-12-18T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Draft contract timeline",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a15",
+          "type": "meeting",
+          "timestamp": "2026-12-24T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Contract walkthrough",
+          "body": null,
+          "contactIds": [
+            "c1",
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a16",
+          "type": "task",
+          "timestamp": "2026-12-22T13:40:39.245Z",
+          "direction": "internal",
+          "subject": "Send contract draft",
+          "body": null,
+          "contactIds": [],
+          "ownerId": "1",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "currency": "USD",
+      "pipeline": "default",
+      "closeDateHistory": [],
+      "stageHistory": [],
+      "url": null,
+      "isClosed": false,
+      "isWon": false,
+      "id": "383779206894",
+      "name": "Cloudnaut – Platform License",
+      "amount": 36000,
+      "stage": "contractsent",
+      "stageLabel": "Contract Sent",
+      "stageOrder": 4,
+      "stageProbability": 0.9,
+      "closeDate": "2027-01-10",
+      "createdAt": "2026-11-02T13:40:39.245Z",
+      "stageEnteredAt": "2026-12-15T13:40:39.245Z",
+      "ownerId": "1",
+      "ownerName": "Maya Chen",
+      "contacts": [
+        {
+          "id": "c1",
+          "name": "Dana Okoye",
+          "jobTitle": "Chief Financial Officer",
+          "email": "dana@cloudnaut.com",
+          "isPrimary": true
+        },
+        {
+          "id": "c2",
+          "name": "Ravi Nair",
+          "jobTitle": "Legal Counsel",
+          "email": "ravi@cloudnaut.com",
+          "isPrimary": false
+        }
+      ],
+      "activities": [
+        {
+          "id": "a17",
+          "type": "email",
+          "timestamp": "2026-11-10T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Pricing options",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a18",
+          "type": "email",
+          "timestamp": "2026-11-12T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Re: Pricing options",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a19",
+          "type": "call",
+          "timestamp": "2026-11-17T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Pricing call with CFO",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a20",
+          "type": "email",
+          "timestamp": "2026-11-26T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Proposal",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a21",
+          "type": "email",
+          "timestamp": "2026-11-28T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Annual billing works",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a22",
+          "type": "email",
+          "timestamp": "2026-12-12T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Contract out for signature",
+          "body": null,
+          "contactIds": [
+            "c1",
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a23",
+          "type": "email",
+          "timestamp": "2026-12-15T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Liability redline",
+          "body": null,
+          "contactIds": [
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a24",
+          "type": "meeting",
+          "timestamp": "2026-12-26T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Legal redline review",
+          "body": null,
+          "contactIds": [
+            "c1",
+            "c2"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a25",
+          "type": "call",
+          "timestamp": "2026-12-17T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Chase signature",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a26",
+          "type": "meeting",
+          "timestamp": "2026-12-19T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Signature call",
+          "body": null,
+          "contactIds": [
+            "c1",
+            "c2"
+          ],
+          "ownerId": "1"
+        }
+      ]
+    },
+    {
+      "currency": "USD",
+      "pipeline": "default",
+      "closeDateHistory": [],
+      "stageHistory": [],
+      "url": null,
+      "isClosed": false,
+      "isWon": false,
+      "id": "383335907046",
+      "name": "Quash – Team License",
+      "amount": 15000,
+      "stage": "qualifiedtobuy",
+      "stageLabel": "Qualified to Buy",
+      "stageOrder": 1,
+      "stageProbability": 0.4,
+      "closeDate": "2027-02-01",
+      "createdAt": "2026-10-26T13:40:39.245Z",
+      "stageEnteredAt": "2026-11-14T13:40:39.245Z",
+      "ownerId": "1",
+      "ownerName": "Dev Patel",
+      "contacts": [
+        {
+          "id": "c1",
+          "name": "Anish Singh",
+          "jobTitle": "Founder",
+          "email": "anish@quashbugs.com",
+          "isPrimary": true
+        }
+      ],
+      "activities": [
+        {
+          "id": "a27",
+          "type": "email",
+          "timestamp": "2026-11-05T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Handoff from Sofia",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a28",
+          "type": "call",
+          "timestamp": "2026-11-07T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Discovery call",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a29",
+          "type": "email",
+          "timestamp": "2026-11-09T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Re: Discovery",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a30",
+          "type": "email",
+          "timestamp": "2026-11-20T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Proposal and seat pricing",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a31",
+          "type": "email",
+          "timestamp": "2026-11-24T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Looks good, checking with finance",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a32",
+          "type": "email",
+          "timestamp": "2026-12-03T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Proposal follow-up",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a33",
+          "type": "email",
+          "timestamp": "2026-12-10T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Checking in",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a34",
+          "type": "task",
+          "timestamp": "2026-12-17T13:40:39.245Z",
+          "direction": "internal",
+          "subject": "Send seat pricing",
+          "body": null,
+          "contactIds": [],
+          "ownerId": "1",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "currency": "USD",
+      "pipeline": "default",
+      "closeDateHistory": [],
+      "stageHistory": [],
+      "url": null,
+      "isClosed": false,
+      "isWon": false,
+      "id": "383336028900",
+      "name": "OperForce AI – Team Plan",
+      "amount": 14000,
+      "stage": "presentationscheduled",
+      "stageLabel": "Presentation Scheduled",
+      "stageOrder": 2,
+      "stageProbability": 0.6,
+      "closeDate": "2027-01-30",
+      "createdAt": "2026-10-19T13:40:39.245Z",
+      "stageEnteredAt": "2026-10-29T13:40:39.245Z",
+      "ownerId": "1",
+      "ownerName": "Dev Patel",
+      "contacts": [
+        {
+          "id": "c1",
+          "name": "Pradeep Soundararajan",
+          "jobTitle": "Operations Manager",
+          "email": "pradeep@operforce.com",
+          "isPrimary": true
+        }
+      ],
+      "activities": [
+        {
+          "id": "a35",
+          "type": "email",
+          "timestamp": "2026-10-23T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Demo recap",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a36",
+          "type": "call",
+          "timestamp": "2026-10-24T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Trial kickoff",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a37",
+          "type": "email",
+          "timestamp": "2026-10-26T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Trial workspace works",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a38",
+          "type": "email",
+          "timestamp": "2026-11-01T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Checking in after the trial",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a39",
+          "type": "task",
+          "timestamp": "2026-12-07T13:40:39.245Z",
+          "direction": "internal",
+          "subject": "Re-engage after silence",
+          "body": null,
+          "contactIds": [],
+          "ownerId": "1",
+          "status": "NOT_STARTED"
+        }
+      ]
+    },
+    {
+      "currency": "USD",
+      "pipeline": "default",
+      "closeDateHistory": [],
+      "stageHistory": [],
+      "url": null,
+      "isClosed": true,
+      "isWon": true,
+      "id": "383336637118",
+      "name": "Paiteq – Implementation",
+      "amount": 18500,
+      "stage": "closedwon",
+      "stageLabel": "Closed Won",
+      "stageOrder": 5,
+      "stageProbability": 1,
+      "closeDate": "2026-12-10",
+      "createdAt": "2026-10-01T13:40:39.245Z",
+      "stageEnteredAt": "2026-12-10T13:40:39.245Z",
+      "ownerId": "1",
+      "ownerName": "Maya Chen",
+      "contacts": [
+        {
+          "id": "c1",
+          "name": "Ujjwal Bhardwaj",
+          "jobTitle": "Founder",
+          "email": "ujjwal@paiteq.com",
+          "isPrimary": true
+        }
+      ],
+      "activities": [
+        {
+          "id": "a40",
+          "type": "email",
+          "timestamp": "2026-10-11T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Intro",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a41",
+          "type": "email",
+          "timestamp": "2026-10-15T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Re: Intro",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a42",
+          "type": "call",
+          "timestamp": "2026-11-20T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Contract negotiation",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a43",
+          "type": "email",
+          "timestamp": "2026-12-09T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Signed",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a44",
+          "type": "email",
+          "timestamp": "2026-12-17T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Kickoff plan",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        }
+      ]
+    },
+    {
+      "currency": "USD",
+      "pipeline": "default",
+      "closeDateHistory": [],
+      "stageHistory": [],
+      "url": null,
+      "isClosed": true,
+      "isWon": false,
+      "id": "383753283259",
+      "name": "Baaz – Expansion",
+      "amount": 9000,
+      "stage": "closedlost",
+      "stageLabel": "Closed Lost",
+      "stageOrder": 5,
+      "stageProbability": 0,
+      "closeDate": "2026-11-28",
+      "createdAt": "2026-10-06T13:40:39.245Z",
+      "stageEnteredAt": "2026-12-05T13:40:39.245Z",
+      "ownerId": "1",
+      "ownerName": "Marcus Reed",
+      "contacts": [
+        {
+          "id": "c1",
+          "name": "Vikas Chadda",
+          "jobTitle": "Founder & CEO",
+          "email": "vikas@baaz.pro",
+          "isPrimary": true
+        }
+      ],
+      "activities": [
+        {
+          "id": "a45",
+          "type": "email",
+          "timestamp": "2026-10-21T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Expansion proposal",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a46",
+          "type": "email",
+          "timestamp": "2026-10-24T13:40:39.245Z",
+          "direction": "inbound",
+          "subject": "Interesting, circling back",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a47",
+          "type": "email",
+          "timestamp": "2026-11-03T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Following up",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        },
+        {
+          "id": "a48",
+          "type": "call",
+          "timestamp": "2026-11-02T13:40:39.245Z",
+          "direction": "outbound",
+          "subject": "Check-in call",
+          "body": null,
+          "contactIds": [
+            "c1"
+          ],
+          "ownerId": "1"
+        }
+      ]
+    }
+  ]
+}

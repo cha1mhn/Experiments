@@ -1,0 +1,225 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deal health card: layout preview</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4f7;font:14px/1.45 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:#1f2d3d}
+main{max-width:780px;margin:0 auto;padding:20px 16px 48px}.note{font-size:12px;color:#6b7785;margin:0 0 12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.tab{border:1px solid #d5dbe1;background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-weight:600;cursor:pointer;display:flex;align-items:center;gap:8px;color:#33475b}
+.tab i{width:9px;height:9px;border-radius:50%;background:var(--c)}.tab small{font-weight:700;color:var(--c)}.tab.on{background:#1f2d3d;color:#fff;border-color:#1f2d3d}.tab.on small{color:#fff}
+.tile{background:#fff;border:1px solid #e1e6eb;border-radius:12px;padding:16px 18px;margin-bottom:12px}h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6b7785;margin:22px 2px 8px}
+.hero{display:flex;gap:20px;align-items:center}.hero h2{font-size:22px;line-height:1.2;margin:2px 0 6px}.band{font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.meta{color:#6b7785;font-size:12.5px}
+.closed{min-width:124px;height:124px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:18px}
+.fc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.fc .k{display:block;font-size:11.5px;color:#6b7785}.fc b{font-size:24px;display:block;line-height:1.2}.fc small{color:#6b7785;font-size:11.5px}
+.bar{height:6px;background:#e8ecf0;border-radius:6px;overflow:hidden;margin-top:6px}.bar.tall{height:8px}.bar i{display:block;height:100%;border-radius:6px}
+.act{display:flex;gap:12px;background:#fff;border:1px solid #e1e6eb;border-radius:12px;padding:12px 14px;margin-bottom:8px}.act .n{width:26px;height:26px;border-radius:50%;background:#1f2d3d;color:#fff;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none}
+.act .body{flex:1;min-width:0}.top{display:flex;justify-content:space-between;gap:10px;align-items:center}.pill{font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.act p,.dim p{margin:3px 0 0;color:#516173;font-size:13px}details{margin-top:8px;border:1px solid #e1e6eb;border-radius:8px;background:#fafbfc}summary{cursor:pointer;padding:7px 10px;font-weight:600;font-size:12.5px;color:#2e5cb8}
+details pre{margin:0;padding:4px 12px 12px;white-space:pre-wrap;font:12.5px/1.5 ui-monospace,Menlo,monospace;color:#33475b}details ul{margin:0;padding:2px 12px 10px 28px;font-size:13px}
+.dim{padding:9px 0;border-bottom:1px solid #eef1f4}.dim:last-child{border:0}.dim .row{display:flex;justify-content:space-between;font-size:13px}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#516173;margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px}.legend .ln{height:2px;width:14px;background:#1f2d3d;border-radius:0;vertical-align:middle}.foot{margin:8px 0 0;font-size:12px;color:#6b7785}
+@media(max-width:640px){.fc{grid-template-columns:repeat(2,1fr)}.hero{flex-direction:column;align-items:flex-start}}
+</style></head><body><main>
+<p class="note">Layout preview rendered from the real health engine output on 2026-12-20 (sample data). HubSpot draws the production card with its own components, so expect it to look plainer.</p>
+<div class="tabs"><button class="tab on" data-i="0" style="--c:#0f9d6a"><i></i>Agnotic<small>99</small></button><button class="tab" data-i="1" style="--c:#0f9d6a"><i></i>Cloudnaut<small>91</small></button><button class="tab" data-i="2" style="--c:#e8730c"><i></i>Quash<small>51</small></button><button class="tab" data-i="3" style="--c:#d6293e"><i></i>OperForce AI<small>13</small></button><button class="tab" data-i="4" style="--c:#0f9d6a"><i></i>Paiteq<small>Won</small></button><button class="tab" data-i="5" style="--c:#6b7785"><i></i>Baaz<small>Lost</small></button></div><article class="card" id="c0" >
+    <section class="hero tile" style="border-top:4px solid #0f9d6a">
+      <svg width="124" height="124" viewBox="0 0 124 124" role="img" aria-label="Health score 99 out of 100">
+    <circle cx="62" cy="62" r="46" fill="none" stroke="#e8ecf0" stroke-width="12"/>
+    <circle cx="62" cy="62" r="46" fill="none" stroke="#0f9d6a" stroke-width="12" stroke-linecap="round"
+      stroke-dasharray="289.0" stroke-dashoffset="2.9" transform="rotate(-90 62 62)"/>
+    <text x="62" y="62" text-anchor="middle" font-size="34" font-weight="700" fill="#1f2d3d">99</text>
+    <text x="62" y="84" text-anchor="middle" font-size="11" fill="#6b7785">of 100</text></svg>
+      <div><div class="band" style="color:#0f9d6a">Healthy</div><h2>On track. Next step is booked.</h2>
+      <div class="meta">Agnotic – Enterprise Rollout · Decision Maker Bought In · Maya Chen · $42,000</div></div></section>
+    <section class="tile"><div class="fc">
+      <div><span class="k">CRM says</span><b>80%</b><div class="bar"><i style="width:80%;background:#9aa5b1"></i></div></div>
+      <div><span class="k">Behaviour says</span><b style="color:#0f9d6a">79%</b><div class="bar"><i style="width:79%;background:#0f9d6a"></i></div></div>
+      <div><span class="k">Expected value</span><b>$33,382</b><small>of $42,000</small></div>
+      <div><span class="k">Value at risk</span><b style="color:#1f2d3d">$218</b><small>vs. CRM stage</small></div></div></section>
+    <h3>Next best actions</h3><div class="act"><div class="n">1</div><div class="body">
+      <div class="top"><b>▦ Confirm the mutual close plan</b><span class="pill" style="color:#51606f;background:#eef1f4">soon</span></div>
+      <p>Nothing is wrong. The risk now is drift, so put the dates in writing with the buyer.</p></div></div>
+    <h3>What is driving the score</h3><section class="tile"><div class="dim"><div class="row"><b>Recency</b><span style="color:#0f9d6a">Recently touched</span></div>
+      <div class="bar tall"><i style="width:100%;background:#0f9d6a"></i></div><p>Last email was 2 days ago.</p></div><div class="dim"><div class="row"><b>Momentum</b><span style="color:#0f9d6a">Gaining pace</span></div>
+      <div class="bar tall"><i style="width:95%;background:#0f9d6a"></i></div><p>6 touches in the last 21 days against 3 in the 21 before.</p></div><div class="dim"><div class="row"><b>Buyer response</b><span style="color:#0f9d6a">Buyer is engaging</span></div>
+      <div class="bar tall"><i style="width:100%;background:#0f9d6a"></i></div><p>4 buyer replies to 4 outbound in 45 days (50% inbound).</p></div><div class="dim"><div class="row"><b>Buyer coverage</b><span style="color:#0f9d6a">Multi-threaded</span></div>
+      <div class="bar tall"><i style="width:100%;background:#0f9d6a"></i></div><p>2 buyer contacts have engaged: Bahubali Magadum, Sri Harsha. Decision-maker is involved.</p></div><div class="dim"><div class="row"><b>Next step</b><span style="color:#0f9d6a">Next step booked</span></div>
+      <div class="bar tall"><i style="width:100%;background:#0f9d6a"></i></div><p>Meeting &quot;Contract walkthrough&quot; on 2026-12-24 (in 4 days), 2 buyer attendees.</p></div><div class="dim"><div class="row"><b>Close-date confidence</b><span style="color:#0f9d6a">Close date holds up</span></div>
+      <div class="bar tall"><i style="width:100%;background:#0f9d6a"></i></div><p>Closing 2027-01-15 (in 25 days), last buyer activity 3 days ago.</p></div></section>
+    <h3>Momentum, last ten weeks</h3><section class="tile"><svg viewBox="0 0 700 170" width="100%" role="img" aria-label="Weekly activity, stacked by type, with buyer replies overlaid"><line x1="28" x2="700" y1="144.0" y2="144.0" stroke="#eef1f4"/><text x="22" y="147.0" text-anchor="end" font-size="10" fill="#9aa5b1">0</text><line x1="28" x2="700" y1="77.0" y2="77.0" stroke="#eef1f4"/><text x="22" y="80.0" text-anchor="end" font-size="10" fill="#9aa5b1">2</text><line x1="28" x2="700" y1="10.0" y2="10.0" stroke="#eef1f4"/><text x="22" y="13.0" text-anchor="end" font-size="10" fill="#9aa5b1">3</text><rect x="40.1" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Oct 11: 1 email</title></rect><rect x="40.1" y="54.7" width="43.0" height="43.7" rx="3" fill="#7b57d6"><title>Oct 11: 1 call</title></rect><rect x="107.3" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Oct 18: 1 email</title></rect><rect x="174.5" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Oct 25: 1 email</title></rect><rect x="241.7" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Nov 1: 1 email</title></rect><rect x="308.9" y="99.3" width="43.0" height="43.7" rx="3" fill="#0f9d6a"><title>Nov 8: 1 meeting</title></rect><rect x="376.1" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Nov 15: 1 email</title></rect><rect x="443.3" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Nov 22: 1 email</title></rect><rect x="510.5" y="99.3" width="43.0" height="43.7" rx="3" fill="#0f9d6a"><title>Nov 29: 1 meeting</title></rect><rect x="577.7" y="54.7" width="43.0" height="88.3" rx="3" fill="#3b6fd4"><title>Dec 6: 2 email</title></rect><rect x="644.9" y="54.7" width="43.0" height="88.3" rx="3" fill="#3b6fd4"><title>Dec 13: 2 email</title></rect><rect x="644.9" y="10.0" width="43.0" height="43.7" rx="3" fill="#7b57d6"><title>Dec 13: 1 call</title></rect><polyline points="61.6,144.0 128.8,99.3 196.0,144.0 263.2,99.3 330.4,144.0 397.6,144.0 464.8,99.3 532.0,144.0 599.2,99.3 666.4,99.3" fill="none" stroke="#1f2d3d" stroke-width="2" stroke-linejoin="round"/><circle cx="128.8" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Oct 18: 1 buyer reply</title></circle><circle cx="263.2" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Nov 1: 1 buyer reply</title></circle><circle cx="464.8" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Nov 22: 1 buyer reply</title></circle><circle cx="599.2" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Dec 6: 1 buyer reply</title></circle><circle cx="666.4" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Dec 13: 1 buyer reply</title></circle><text x="61.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 11</text><text x="128.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 18</text><text x="196.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 25</text><text x="263.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 1</text><text x="330.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 8</text><text x="397.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 15</text><text x="464.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 22</text><text x="532.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 29</text><text x="599.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 6</text><text x="666.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 13</text></svg><div class="legend"><span><i style="background:#3b6fd4"></i>emails</span><span><i style="background:#7b57d6"></i>calls</span><span><i style="background:#0f9d6a"></i>meetings</span><span><i style="background:#c6a23a"></i>notes</span><span><i class="ln"></i>buyer replies</span></div>
+      <p class="foot">Last touch 2 days ago · last buyer reply 3 days ago · 2 of 2 contacts engaged</p></section>
+  </article><article class="card" id="c1" hidden>
+    <section class="hero tile" style="border-top:4px solid #0f9d6a">
+      <svg width="124" height="124" viewBox="0 0 124 124" role="img" aria-label="Health score 91 out of 100">
+    <circle cx="62" cy="62" r="46" fill="none" stroke="#e8ecf0" stroke-width="12"/>
+    <circle cx="62" cy="62" r="46" fill="none" stroke="#0f9d6a" stroke-width="12" stroke-linecap="round"
+      stroke-dasharray="289.0" stroke-dashoffset="26.0" transform="rotate(-90 62 62)"/>
+    <text x="62" y="62" text-anchor="middle" font-size="34" font-weight="700" fill="#1f2d3d">91</text>
+    <text x="62" y="84" text-anchor="middle" font-size="11" fill="#6b7785">of 100</text></svg>
+      <div><div class="band" style="color:#0f9d6a">Healthy</div><h2>On track. Next step is booked.</h2>
+      <div class="meta">Cloudnaut – Platform License · Contract Sent · Maya Chen · $36,000</div></div></section>
+    <section class="tile"><div class="fc">
+      <div><span class="k">CRM says</span><b>90%</b><div class="bar"><i style="width:90%;background:#9aa5b1"></i></div></div>
+      <div><span class="k">Behaviour says</span><b style="color:#0f9d6a">85%</b><div class="bar"><i style="width:85%;background:#0f9d6a"></i></div></div>
+      <div><span class="k">Expected value</span><b>$30,505</b><small>of $36,000</small></div>
+      <div><span class="k">Value at risk</span><b style="color:#1f2d3d">$1,895</b><small>vs. CRM stage</small></div></div></section>
+    <h3>Next best actions</h3><div class="act"><div class="n">1</div><div class="body">
+      <div class="top"><b>▦ Confirm the mutual close plan</b><span class="pill" style="color:#51606f;background:#eef1f4">soon</span></div>
+      <p>Nothing is wrong. The risk now is drift, so put the dates in writing with the buyer.</p></div></div>
+    <h3>What is driving the score</h3><section class="tile"><div class="dim"><div class="row"><b>Recency</b><span style="color:#0f9d6a">Recently touched</span></div>
+      <div class="bar tall"><i style="width:100%;background:#0f9d6a"></i></div><p>Last meeting was yesterday.</p></div><div class="dim"><div class="row"><b>Momentum</b><span style="color:#0f9d6a">Holding pace</span></div>
+      <div class="bar tall"><i style="width:70%;background:#0f9d6a"></i></div><p>4 touches in the last 21 days against 5 in the 21 before.</p></div><div class="dim"><div class="row"><b>Buyer response</b><span style="color:#0f9d6a">Replies are thin</span></div>
+      <div class="bar tall"><i style="width:70%;background:#0f9d6a"></i></div><p>3 buyer replies to 5 outbound in 45 days (38% inbound).</p></div><div class="dim"><div class="row"><b>Buyer coverage</b><span style="color:#0f9d6a">Multi-threaded</span></div>
+      <div class="bar tall"><i style="width:100%;background:#0f9d6a"></i></div><p>2 buyer contacts have engaged: Dana Okoye, Ravi Nair. Decision-maker is involved.</p></div><div class="dim"><div class="row"><b>Next step</b><span style="color:#0f9d6a">Next step booked</span></div>
+      <div class="bar tall"><i style="width:100%;background:#0f9d6a"></i></div><p>Meeting &quot;Legal redline review&quot; on 2026-12-26 (in 6 days), 2 buyer attendees.</p></div><div class="dim"><div class="row"><b>Close-date confidence</b><span style="color:#0f9d6a">Close date holds up</span></div>
+      <div class="bar tall"><i style="width:100%;background:#0f9d6a"></i></div><p>Closing 2027-01-10 (in 20 days), last buyer activity 5 days ago.</p></div></section>
+    <h3>Momentum, last ten weeks</h3><section class="tile"><svg viewBox="0 0 700 170" width="100%" role="img" aria-label="Weekly activity, stacked by type, with buyer replies overlaid"><line x1="28" x2="700" y1="144.0" y2="144.0" stroke="#eef1f4"/><text x="22" y="147.0" text-anchor="end" font-size="10" fill="#9aa5b1">0</text><line x1="28" x2="700" y1="77.0" y2="77.0" stroke="#eef1f4"/><text x="22" y="80.0" text-anchor="end" font-size="10" fill="#9aa5b1">2</text><line x1="28" x2="700" y1="10.0" y2="10.0" stroke="#eef1f4"/><text x="22" y="13.0" text-anchor="end" font-size="10" fill="#9aa5b1">3</text><rect x="308.9" y="54.7" width="43.0" height="88.3" rx="3" fill="#3b6fd4"><title>Nov 8: 2 email</title></rect><rect x="376.1" y="99.3" width="43.0" height="43.7" rx="3" fill="#7b57d6"><title>Nov 15: 1 call</title></rect><rect x="443.3" y="54.7" width="43.0" height="88.3" rx="3" fill="#3b6fd4"><title>Nov 22: 2 email</title></rect><rect x="577.7" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Dec 6: 1 email</title></rect><rect x="644.9" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Dec 13: 1 email</title></rect><rect x="644.9" y="54.7" width="43.0" height="43.7" rx="3" fill="#7b57d6"><title>Dec 13: 1 call</title></rect><rect x="644.9" y="10.0" width="43.0" height="43.7" rx="3" fill="#0f9d6a"><title>Dec 13: 1 meeting</title></rect><polyline points="61.6,144.0 128.8,144.0 196.0,144.0 263.2,144.0 330.4,99.3 397.6,144.0 464.8,99.3 532.0,144.0 599.2,144.0 666.4,99.3" fill="none" stroke="#1f2d3d" stroke-width="2" stroke-linejoin="round"/><circle cx="330.4" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Nov 8: 1 buyer reply</title></circle><circle cx="464.8" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Nov 22: 1 buyer reply</title></circle><circle cx="666.4" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Dec 13: 1 buyer reply</title></circle><text x="61.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 11</text><text x="128.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 18</text><text x="196.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 25</text><text x="263.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 1</text><text x="330.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 8</text><text x="397.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 15</text><text x="464.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 22</text><text x="532.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 29</text><text x="599.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 6</text><text x="666.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 13</text></svg><div class="legend"><span><i style="background:#3b6fd4"></i>emails</span><span><i style="background:#7b57d6"></i>calls</span><span><i style="background:#0f9d6a"></i>meetings</span><span><i style="background:#c6a23a"></i>notes</span><span><i class="ln"></i>buyer replies</span></div>
+      <p class="foot">Last touch 1 days ago · last buyer reply 5 days ago · 2 of 2 contacts engaged</p></section>
+  </article><article class="card" id="c2" hidden>
+    <section class="hero tile" style="border-top:4px solid #e8730c">
+      <svg width="124" height="124" viewBox="0 0 124 124" role="img" aria-label="Health score 51 out of 100">
+    <circle cx="62" cy="62" r="46" fill="none" stroke="#e8ecf0" stroke-width="12"/>
+    <circle cx="62" cy="62" r="46" fill="none" stroke="#e8730c" stroke-width="12" stroke-linecap="round"
+      stroke-dasharray="289.0" stroke-dashoffset="141.6" transform="rotate(-90 62 62)"/>
+    <text x="62" y="62" text-anchor="middle" font-size="34" font-weight="700" fill="#1f2d3d">51</text>
+    <text x="62" y="84" text-anchor="middle" font-size="11" fill="#6b7785">of 100</text></svg>
+      <div><div class="band" style="color:#e8730c">At risk</div><h2>Nothing booked. Quiet for 10 days.</h2>
+      <div class="meta">Quash – Team License · Qualified to Buy · Dev Patel · $15,000</div></div></section>
+    <section class="tile"><div class="fc">
+      <div><span class="k">CRM says</span><b>40%</b><div class="bar"><i style="width:40%;background:#9aa5b1"></i></div></div>
+      <div><span class="k">Behaviour says</span><b style="color:#e8730c">27%</b><div class="bar"><i style="width:27%;background:#e8730c"></i></div></div>
+      <div><span class="k">Expected value</span><b>$4,089</b><small>of $15,000</small></div>
+      <div><span class="k">Value at risk</span><b style="color:#1f2d3d">$1,911</b><small>vs. CRM stage</small></div></div></section>
+    <h3>Next best actions</h3><div class="act"><div class="n">1</div><div class="body">
+      <div class="top"><b>▦ Book the next meeting</b><span class="pill" style="color:#b9770e;background:#fdf3dc">this week</span></div>
+      <p>Nothing scheduled with the buyer.</p><details><summary>Draft: Next step on Quash</summary><pre>Hi Anish,
+
+To keep us on track, can we hold 30 minutes on [day, time] or [day, time]?
+
+I will bring [the one thing they need to decide] so we leave with a clear yes or no on the next step.
+
+Thanks,
+Dev Patel</pre></details></div></div><div class="act"><div class="n">2</div><div class="body">
+      <div class="top"><b>✉ Add a second buyer contact</b><span class="pill" style="color:#b9770e;background:#fdf3dc">this week</span></div>
+      <p>Single-threaded: only Anish Singh has engaged.</p><details><summary>Draft: Who else should be in the loop for Quash?</summary><pre>Hi Anish,
+
+So that nothing stalls when schedules get busy, who else on your team should be copied on next steps?
+
+Happy to send them a short summary of where we are.
+
+Thanks,
+Dev Patel</pre></details></div></div><div class="act"><div class="n">3</div><div class="body">
+      <div class="top"><b>☑ Clear 1 overdue task</b><span class="pill" style="color:#b9770e;background:#fdf3dc">this week</span></div>
+      <p>Send seat pricing</p></div></div>
+    <h3>What is driving the score</h3><section class="tile"><div class="dim"><div class="row"><b>Recency</b><span style="color:#d99a06">Quiet for 10 days</span></div>
+      <div class="bar tall"><i style="width:60%;background:#d99a06"></i></div><p>Last email was 10 days ago.</p></div><div class="dim"><div class="row"><b>Momentum</b><span style="color:#0f9d6a">Holding pace</span></div>
+      <div class="bar tall"><i style="width:70%;background:#0f9d6a"></i></div><p>2 touches in the last 21 days against 3 in the 21 before.</p></div><div class="dim"><div class="row"><b>Buyer response</b><span style="color:#0f9d6a">Replies are thin</span></div>
+      <div class="bar tall"><i style="width:70%;background:#0f9d6a"></i></div><p>2 buyer replies to 4 outbound in 45 days (33% inbound).</p></div><div class="dim"><div class="row"><b>Buyer coverage</b><span style="color:#d99a06">Single-threaded</span></div>
+      <div class="bar tall"><i style="width:45%;background:#d99a06"></i></div><p>Single-threaded: only Anish Singh has engaged.</p></div><div class="dim"><div class="row"><b>Next step</b><span style="color:#d6293e">Nothing booked</span></div>
+      <div class="bar tall"><i style="width:5%;background:#d6293e"></i></div><p>Nothing scheduled with the buyer.</p></div><div class="dim"><div class="row"><b>Close-date confidence</b><span style="color:#d99a06">Close date is shaky</span></div>
+      <div class="bar tall"><i style="width:50%;background:#d99a06"></i></div><p>Last buyer-initiated activity was the 2026-11-24 email, 26 days ago — past the 14-day bar.</p></div></section>
+    <h3>Momentum, last ten weeks</h3><section class="tile"><svg viewBox="0 0 700 170" width="100%" role="img" aria-label="Weekly activity, stacked by type, with buyer replies overlaid"><line x1="28" x2="700" y1="144.0" y2="144.0" stroke="#eef1f4"/><text x="22" y="147.0" text-anchor="end" font-size="10" fill="#9aa5b1">0</text><line x1="28" x2="700" y1="77.0" y2="77.0" stroke="#eef1f4"/><text x="22" y="80.0" text-anchor="end" font-size="10" fill="#9aa5b1">2</text><line x1="28" x2="700" y1="10.0" y2="10.0" stroke="#eef1f4"/><text x="22" y="13.0" text-anchor="end" font-size="10" fill="#9aa5b1">3</text><rect x="241.7" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Nov 1: 1 email</title></rect><rect x="241.7" y="54.7" width="43.0" height="43.7" rx="3" fill="#7b57d6"><title>Nov 1: 1 call</title></rect><rect x="308.9" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Nov 8: 1 email</title></rect><rect x="376.1" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Nov 15: 1 email</title></rect><rect x="443.3" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Nov 22: 1 email</title></rect><rect x="510.5" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Nov 29: 1 email</title></rect><rect x="577.7" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Dec 6: 1 email</title></rect><polyline points="61.6,144.0 128.8,144.0 196.0,144.0 263.2,144.0 330.4,99.3 397.6,144.0 464.8,99.3 532.0,144.0 599.2,144.0 666.4,144.0" fill="none" stroke="#1f2d3d" stroke-width="2" stroke-linejoin="round"/><circle cx="330.4" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Nov 8: 1 buyer reply</title></circle><circle cx="464.8" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Nov 22: 1 buyer reply</title></circle><text x="61.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 11</text><text x="128.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 18</text><text x="196.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 25</text><text x="263.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 1</text><text x="330.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 8</text><text x="397.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 15</text><text x="464.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 22</text><text x="532.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 29</text><text x="599.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 6</text><text x="666.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 13</text></svg><div class="legend"><span><i style="background:#3b6fd4"></i>emails</span><span><i style="background:#7b57d6"></i>calls</span><span><i style="background:#0f9d6a"></i>meetings</span><span><i style="background:#c6a23a"></i>notes</span><span><i class="ln"></i>buyer replies</span></div>
+      <p class="foot">Last touch 10 days ago · last buyer reply 26 days ago · 1 of 1 contacts engaged</p></section>
+  </article><article class="card" id="c3" hidden>
+    <section class="hero tile" style="border-top:4px solid #d6293e">
+      <svg width="124" height="124" viewBox="0 0 124 124" role="img" aria-label="Health score 13 out of 100">
+    <circle cx="62" cy="62" r="46" fill="none" stroke="#e8ecf0" stroke-width="12"/>
+    <circle cx="62" cy="62" r="46" fill="none" stroke="#d6293e" stroke-width="12" stroke-linecap="round"
+      stroke-dasharray="289.0" stroke-dashoffset="251.5" transform="rotate(-90 62 62)"/>
+    <text x="62" y="62" text-anchor="middle" font-size="34" font-weight="700" fill="#1f2d3d">13</text>
+    <text x="62" y="84" text-anchor="middle" font-size="11" fill="#6b7785">of 100</text></svg>
+      <div><div class="band" style="color:#d6293e">Critical</div><h2>Quiet for 49 days. Nothing booked.</h2>
+      <div class="meta">OperForce AI – Team Plan · Presentation Scheduled · Dev Patel · $14,000</div></div></section>
+    <section class="tile"><div class="fc">
+      <div><span class="k">CRM says</span><b>60%</b><div class="bar"><i style="width:60%;background:#9aa5b1"></i></div></div>
+      <div><span class="k">Behaviour says</span><b style="color:#d6293e">26%</b><div class="bar"><i style="width:26%;background:#d6293e"></i></div></div>
+      <div><span class="k">Expected value</span><b>$3,650</b><small>of $14,000</small></div>
+      <div><span class="k">Value at risk</span><b style="color:#d6293e">$4,750</b><small>vs. CRM stage</small></div></div></section>
+    <h3>Next best actions</h3><div class="act"><div class="n">1</div><div class="body">
+      <div class="top"><b>✉ Send a last-chance note, then change channel</b><span class="pill" style="color:#d6293e;background:#fdecee">now</span></div>
+      <p>49 days without a touch. A fourth follow-up in the same tone will not land.</p><details><summary>Draft: Should I close the loop on OperForce AI?</summary><pre>Hi Pradeep,
+
+I haven't heard back since 49 days ago, so I'll assume the timing has changed.
+
+Should I close this out, or is there a better moment to pick it up? A one-line answer is plenty.
+
+Thanks,
+Dev Patel</pre></details></div></div><div class="act"><div class="n">2</div><div class="body">
+      <div class="top"><b>▦ Book the next meeting</b><span class="pill" style="color:#b9770e;background:#fdf3dc">this week</span></div>
+      <p>Nothing scheduled with the buyer.</p><details><summary>Draft: Next step on OperForce AI</summary><pre>Hi Pradeep,
+
+To keep us on track, can we hold 30 minutes on [day, time] or [day, time]?
+
+I will bring [the one thing they need to decide] so we leave with a clear yes or no on the next step.
+
+Thanks,
+Dev Patel</pre></details></div></div><div class="act"><div class="n">3</div><div class="body">
+      <div class="top"><b>✉ Get an executive sponsor in the room</b><span class="pill" style="color:#b9770e;background:#fdf3dc">this week</span></div>
+      <p>No decision-maker-level contact on the deal. Titles present: Operations Manager. Single-threaded: 1 buyer contact engaged.</p><details><summary>Draft: Who else should join for OperForce AI?</summary><pre>Hi Pradeep,
+
+Before we go further, who on your side signs off on this, and what do they need to see?
+
+If it helps, I can prepare a one-page summary you can forward to them.
+
+Thanks,
+Dev Patel</pre></details></div></div><div class="act"><div class="n">4</div><div class="body">
+      <div class="top"><b>✉ Propose a mutual action plan</b><span class="pill" style="color:#b9770e;background:#fdf3dc">this week</span></div>
+      <p>52 days in &quot;Presentation Scheduled&quot; against a 45-day norm.</p><details><summary>Draft: Proposed plan to get OperForce AI live</summary><pre>Hi Pradeep,
+
+To keep this moving, here is a simple plan with owners and dates:
+
+1. [Step] - [owner] - [date]
+2. [Step] - [owner] - [date]
+3. Signature - [owner] - [date]
+
+Does this match how you see it? Edit anything that is off.
+
+Thanks,
+Dev Patel</pre></details></div></div>
+    <h3>What is driving the score</h3><section class="tile"><div class="dim"><div class="row"><b>Recency</b><span style="color:#d6293e">Quiet for 49 days</span></div>
+      <div class="bar tall"><i style="width:5%;background:#d6293e"></i></div><p>Last email was 49 days ago.</p></div><div class="dim"><div class="row"><b>Momentum</b><span style="color:#d6293e">Dormant 42+ days</span></div>
+      <div class="bar tall"><i style="width:5%;background:#d6293e"></i></div><p>0 touches in the last 21 days against 0 in the 21 before.</p></div><div class="dim"><div class="row"><b>Buyer response</b><span style="color:#9aa5b1">not enough data</span></div>
+      <div class="bar tall"><i style="width:0%;background:#9aa5b1"></i></div><p>No emails or calls in the last 45 days to judge.</p></div><div class="dim"><div class="row"><b>Buyer coverage</b><span style="color:#d99a06">Single-threaded</span></div>
+      <div class="bar tall"><i style="width:45%;background:#d99a06"></i></div><p>Single-threaded: only Pradeep Soundararajan has engaged. No decision-maker has engaged.</p></div><div class="dim"><div class="row"><b>Next step</b><span style="color:#d6293e">Nothing booked</span></div>
+      <div class="bar tall"><i style="width:5%;background:#d6293e"></i></div><p>Nothing scheduled with the buyer.</p></div><div class="dim"><div class="row"><b>Close-date confidence</b><span style="color:#d6293e">Close date unsupported</span></div>
+      <div class="bar tall"><i style="width:10%;background:#d6293e"></i></div><p>Last buyer-initiated activity was the 2026-10-26 email, 55 days ago — past the 14-day bar. 52 days in &quot;Presentation Scheduled&quot; against a 45-day norm.</p></div></section>
+    <h3>Momentum, last ten weeks</h3><section class="tile"><svg viewBox="0 0 700 170" width="100%" role="img" aria-label="Weekly activity, stacked by type, with buyer replies overlaid"><line x1="28" x2="700" y1="144.0" y2="144.0" stroke="#eef1f4"/><text x="22" y="147.0" text-anchor="end" font-size="10" fill="#9aa5b1">0</text><line x1="28" x2="700" y1="77.0" y2="77.0" stroke="#eef1f4"/><text x="22" y="80.0" text-anchor="end" font-size="10" fill="#9aa5b1">2</text><line x1="28" x2="700" y1="10.0" y2="10.0" stroke="#eef1f4"/><text x="22" y="13.0" text-anchor="end" font-size="10" fill="#9aa5b1">3</text><rect x="107.3" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Oct 18: 1 email</title></rect><rect x="107.3" y="54.7" width="43.0" height="43.7" rx="3" fill="#7b57d6"><title>Oct 18: 1 call</title></rect><rect x="174.5" y="54.7" width="43.0" height="88.3" rx="3" fill="#3b6fd4"><title>Oct 25: 2 email</title></rect><polyline points="61.6,144.0 128.8,144.0 196.0,99.3 263.2,144.0 330.4,144.0 397.6,144.0 464.8,144.0 532.0,144.0 599.2,144.0 666.4,144.0" fill="none" stroke="#1f2d3d" stroke-width="2" stroke-linejoin="round"/><circle cx="196.0" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Oct 25: 1 buyer reply</title></circle><text x="61.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 11</text><text x="128.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 18</text><text x="196.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 25</text><text x="263.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 1</text><text x="330.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 8</text><text x="397.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 15</text><text x="464.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 22</text><text x="532.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 29</text><text x="599.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 6</text><text x="666.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 13</text></svg><div class="legend"><span><i style="background:#3b6fd4"></i>emails</span><span><i style="background:#7b57d6"></i>calls</span><span><i style="background:#0f9d6a"></i>meetings</span><span><i style="background:#c6a23a"></i>notes</span><span><i class="ln"></i>buyer replies</span></div>
+      <p class="foot">Last touch 49 days ago · last buyer reply 55 days ago · 1 of 1 contacts engaged</p></section>
+  </article><article class="card" id="c4" hidden>
+    <section class="hero tile" style="border-top:4px solid #0f9d6a">
+      <div class="closed" style="background:#0f9d6a">Won</div>
+      <div><div class="band" style="color:#0f9d6a">Won</div><h2>Closed won. Make it stick.</h2>
+      <div class="meta">Paiteq – Implementation · Closed Won · Maya Chen · $18,500</div></div></section>
+    
+    <h3>Next best actions</h3><div class="act"><div class="n">1</div><div class="body">
+      <div class="top"><b>✉ Hand off to onboarding</b><span class="pill" style="color:#d6293e;background:#fdecee">now</span></div>
+      <p>The sale is only done when the customer is live.</p><details><summary>Draft: Welcome to the team: Paiteq</summary><pre>Hi Ujjwal,
+
+Introducing you to [CS owner], who will run onboarding.
+
+They will reach out this week with a kickoff time.
+
+Thanks,
+Maya Chen</pre></details></div></div><div class="act"><div class="n">2</div><div class="body">
+      <div class="top"><b>✉ Ask for a reference once they are live</b><span class="pill" style="color:#b9770e;background:#fdf3dc">this week</span></div>
+      <p>Closed-won deals are the cheapest source of the next deal.</p></div></div><div class="act"><div class="n">3</div><div class="body">
+      <div class="top"><b>☑ Map the expansion</b><span class="pill" style="color:#51606f;background:#eef1f4">soon</span></div>
+      <p>Note who else in the company has the same problem.</p></div></div>
+    
+    <h3>Momentum, last ten weeks</h3><section class="tile"><svg viewBox="0 0 700 170" width="100%" role="img" aria-label="Weekly activity, stacked by type, with buyer replies overlaid"><line x1="28" x2="700" y1="144.0" y2="144.0" stroke="#eef1f4"/><text x="22" y="147.0" text-anchor="end" font-size="10" fill="#9aa5b1">0</text><line x1="28" x2="700" y1="77.0" y2="77.0" stroke="#eef1f4"/><text x="22" y="80.0" text-anchor="end" font-size="10" fill="#9aa5b1">2</text><line x1="28" x2="700" y1="10.0" y2="10.0" stroke="#eef1f4"/><text x="22" y="13.0" text-anchor="end" font-size="10" fill="#9aa5b1">3</text><rect x="40.1" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Oct 11: 1 email</title></rect><rect x="376.1" y="99.3" width="43.0" height="43.7" rx="3" fill="#7b57d6"><title>Nov 15: 1 call</title></rect><rect x="577.7" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Dec 6: 1 email</title></rect><rect x="644.9" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Dec 13: 1 email</title></rect><polyline points="61.6,99.3 128.8,144.0 196.0,144.0 263.2,144.0 330.4,144.0 397.6,144.0 464.8,144.0 532.0,144.0 599.2,99.3 666.4,144.0" fill="none" stroke="#1f2d3d" stroke-width="2" stroke-linejoin="round"/><circle cx="61.6" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Oct 11: 1 buyer reply</title></circle><circle cx="599.2" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Dec 6: 1 buyer reply</title></circle><text x="61.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 11</text><text x="128.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 18</text><text x="196.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 25</text><text x="263.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 1</text><text x="330.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 8</text><text x="397.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 15</text><text x="464.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 22</text><text x="532.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 29</text><text x="599.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 6</text><text x="666.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 13</text></svg><div class="legend"><span><i style="background:#3b6fd4"></i>emails</span><span><i style="background:#7b57d6"></i>calls</span><span><i style="background:#0f9d6a"></i>meetings</span><span><i style="background:#c6a23a"></i>notes</span><span><i class="ln"></i>buyer replies</span></div>
+      <p class="foot">Last touch 3 days ago · last buyer reply 11 days ago · 1 of 1 contacts engaged</p></section>
+  </article><article class="card" id="c5" hidden>
+    <section class="hero tile" style="border-top:4px solid #6b7785">
+      <div class="closed" style="background:#6b7785">Lost</div>
+      <div><div class="band" style="color:#6b7785">Lost</div><h2>Closed lost. Capture why, then set a re-engage date.</h2>
+      <div class="meta">Baaz – Expansion · Closed Lost · Marcus Reed · $9,000</div></div></section>
+    
+    <h3>Next best actions</h3><div class="act"><div class="n">1</div><div class="body">
+      <div class="top"><b>☑ Record why it was lost</b><span class="pill" style="color:#d6293e;background:#fdecee">now</span></div>
+      <p>A loss without a reason cannot teach the next forecast.</p></div></div><div class="act"><div class="n">2</div><div class="body">
+      <div class="top"><b>☑ Set a re-engage date</b><span class="pill" style="color:#b9770e;background:#fdf3dc">this week</span></div>
+      <p>Budgets reset. A dated follow-up beats a dead record.</p></div></div><div class="act"><div class="n">3</div><div class="body">
+      <div class="top"><b>✎ Write a two-line debrief</b><span class="pill" style="color:#51606f;background:#eef1f4">soon</span></div>
+      <p>What would have changed the outcome? Write it while you remember.</p></div></div>
+    
+    <h3>Momentum, last ten weeks</h3><section class="tile"><svg viewBox="0 0 700 170" width="100%" role="img" aria-label="Weekly activity, stacked by type, with buyer replies overlaid"><line x1="28" x2="700" y1="144.0" y2="144.0" stroke="#eef1f4"/><text x="22" y="147.0" text-anchor="end" font-size="10" fill="#9aa5b1">0</text><line x1="28" x2="700" y1="77.0" y2="77.0" stroke="#eef1f4"/><text x="22" y="80.0" text-anchor="end" font-size="10" fill="#9aa5b1">2</text><line x1="28" x2="700" y1="10.0" y2="10.0" stroke="#eef1f4"/><text x="22" y="13.0" text-anchor="end" font-size="10" fill="#9aa5b1">3</text><rect x="107.3" y="54.7" width="43.0" height="88.3" rx="3" fill="#3b6fd4"><title>Oct 18: 2 email</title></rect><rect x="241.7" y="99.3" width="43.0" height="43.7" rx="3" fill="#3b6fd4"><title>Nov 1: 1 email</title></rect><rect x="241.7" y="54.7" width="43.0" height="43.7" rx="3" fill="#7b57d6"><title>Nov 1: 1 call</title></rect><polyline points="61.6,144.0 128.8,99.3 196.0,144.0 263.2,144.0 330.4,144.0 397.6,144.0 464.8,144.0 532.0,144.0 599.2,144.0 666.4,144.0" fill="none" stroke="#1f2d3d" stroke-width="2" stroke-linejoin="round"/><circle cx="128.8" cy="99.3" r="4.5" fill="#fff" stroke="#1f2d3d" stroke-width="2"><title>Oct 18: 1 buyer reply</title></circle><text x="61.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 11</text><text x="128.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 18</text><text x="196.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Oct 25</text><text x="263.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 1</text><text x="330.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 8</text><text x="397.6" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 15</text><text x="464.8" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 22</text><text x="532.0" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Nov 29</text><text x="599.2" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 6</text><text x="666.4" y="162" text-anchor="middle" font-size="10" fill="#6b7785">Dec 13</text></svg><div class="legend"><span><i style="background:#3b6fd4"></i>emails</span><span><i style="background:#7b57d6"></i>calls</span><span><i style="background:#0f9d6a"></i>meetings</span><span><i style="background:#c6a23a"></i>notes</span><span><i class="ln"></i>buyer replies</span></div>
+      <p class="foot">Last touch 47 days ago · last buyer reply 57 days ago · 1 of 1 contacts engaged</p></section>
+  </article></main>
+<script>document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));document.querySelectorAll('.card').forEach((c,i)=>c.hidden=i!=t.dataset.i)})</script></body></html>
