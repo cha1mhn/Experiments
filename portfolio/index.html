@@ -276,7 +276,7 @@ const WORK = [
 
 // n is omitted where the brand is unconfirmed: those chips get no tooltip
 // and no alt text, rather than labelling a logo wrongly
-// d says what the tool does in my setup. Unconfirmed brands get no name or note.
+// d says what the tool does in my setup.
 const TOOLS = [
   { n:'Clay',        f:'clay',        d:'Prospecting and enrichment'              },
   { n:'HubSpot',     f:'hubspot',     d:'CRM, routing, workflows and reporting'   },
@@ -284,9 +284,9 @@ const TOOLS = [
   { n:'HockeyStack', f:'hockeystack', d:'Attribution and funnel analytics'        },
   { n:'Claude',      f:'claude',      d:'The AI layer: scoring, summaries, drafts' },
   { n:'Default',     f:'default',     d:'Inbound routing and scheduling'          },
-  {                  f:'tool-arcs'     },
-  {                  f:'tool-nodes'    },
-  {                  f:'tool-asterisk' }
+  { n:'Introw',      f:'tool-arcs',     d:'Partner relationship management'         },
+  { n:'Nooks',       f:'tool-nodes',    d:'Sales dialler'                           },
+  { n:'Apollo',      f:'tool-asterisk', d:'Contact data and enrichment'             }
 ];
 
 const GH_USER = 'cha1mhn';
@@ -337,10 +337,8 @@ document.getElementById('work').innerHTML = WORK.map(w => `
   </div>`).join('');
 
 const toolChip = t => `<span class="tool"><img src="tools/${esc(t.f)}.png" alt="" width="28" height="28" loading="lazy" /></span>`;
-const named = TOOLS.filter(t => t.d), rest = TOOLS.filter(t => !t.d);
 document.getElementById('tools').innerHTML = '<span class="tools-lbl">Stack</span>' +
-  named.map(t => `<div class="stg">${toolChip(t)}<div><b>${esc(t.n)}</b><span class="d">${esc(t.d)}</span></div></div>`).join('') +
-  `<div class="also">Also${rest.map(toolChip).join('')}</div>`;
+  TOOLS.map(t => `<div class="stg">${toolChip(t)}<div><b>${esc(t.n)}</b><span class="d">${esc(t.d)}</span></div></div>`).join('');
 
 const repoUrl = `https://github.com/${GH_USER}/${GH_REPO}`;
 
