@@ -113,22 +113,24 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:56px 0 2px;letter-spac
 
 /* projects: the repo, then what lives inside it */
 #repos{border-top:1px solid var(--line)}
-.repo-head{display:flex;align-items:center;padding:14px 0 12px;color:var(--ac2);font-weight:500;
+.repo-head{display:flex;align-items:center;padding:14px 0 6px;color:var(--ac2);font-weight:500;
            transition:transform .3s cubic-bezier(.22,1,.36,1)}
 .repo-head:hover{transform:translateX(4px)}
-.repo-head .ar{margin-left:10px}
-.proj-list{margin-left:2px;padding-left:20px;border-left:1px solid var(--line)}
-.repo{display:block;padding:14px 0;border-bottom:1px solid var(--line);
-      transition:opacity .3s,transform .35s cubic-bezier(.22,1,.36,1)}
-.repo:hover{transform:translateX(4px)}
-.proj-list .repo:last-child{border-bottom:0;padding-bottom:6px}
-.repo .rname{color:var(--ac2);font-weight:500}
-.repo .ar,.repo-head .ar{color:var(--ac2);transition:transform .3s cubic-bezier(.22,1,.36,1)}
-.repo .ar{float:right}
-.repo:hover .ar,.repo-head:hover .ar{transform:translate(4px,-4px)}
-.repo .rdesc{color:var(--dim);font-size:14px;margin-top:4px;max-width:58ch}
-.repo .rmeta{display:flex;gap:15px;align-items:center;margin-top:8px;font-size:12.5px;color:var(--dim)}
-.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:6px;vertical-align:-1px}
+.repo-head .ar{margin-left:10px;transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.repo-head:hover .ar{transform:translate(4px,-4px)}
+/* one row per experiment: icon chip, h3, one line, arrow */
+.proj{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);
+      transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.proj:hover{transform:translateX(4px)}
+.pi{flex:none;width:34px;height:34px;border-radius:20%;border:1px solid var(--line);display:grid;
+    place-items:center;color:var(--ac2);transition:border-color .25s,background .25s}
+.proj:hover .pi{border-color:var(--ac2);background:color-mix(in srgb,var(--ac2) 8%,var(--bg))}
+.pi svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pt{flex:1;min-width:0}
+.pt h3{font:inherit;font-size:15.5px;font-weight:500;letter-spacing:-.011em;margin:0}
+.pt p{color:var(--dim);font-size:14px;margin:2px 0 0}
+.proj .ar{flex:none;color:var(--ac2);transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.proj:hover .ar{transform:translate(4px,-4px)}
 
 /* education */
 .links{border-top:1px solid var(--line)}
@@ -231,21 +233,25 @@ const TOOLS = [
 
 const GH_USER = 'cha1mhn';
 const GH_REPO = 'Experiments';
-const LANG_COLOR = { JavaScript:'#f1e05a', HTML:'#e34c26' };
-// The directory list comes live from GitHub. This only supplies the wording,
-// so a new directory in the repo shows up on its own, named after itself.
-const PROJECT_INFO = {
-  'revops-forecasting-tool': { name:'RevOps Forecasting Tool', lang:'JavaScript',
-    desc:'Revenue forecasting that embeds into HubSpot as a CRM Card. Weighted pipeline, forecast categories, historical win-rate and trend-based methods.' },
-  'forecast-variance-explainer': { name:'Forecast Variance Explainer', lang:'JavaScript',
-    desc:'Takes two forecast snapshots and explains the move deal by deal, in English, so a number becomes three deals advancing or one slipping. Reads the forecasting tool\u2019s output with no mapping.' },
-  'deal-inspection': { name:'Deal Inspection', lang:'JavaScript',
-    desc:'Works out whether a pipeline is genuine buying intent, deal by deal, from evidence already in the CRM. Asks the six questions a RevOps lead asks in a pipeline review, and says so when the CRM cannot answer one.' },
-  'portfolio': { name:'This site', lang:'HTML',
-    desc:'One HTML file, one photo and a folder of logos. No framework and no build step.' }
+// Directories come live from GitHub. This supplies the wording and the icon,
+// so a new directory still shows up on its own, named after itself.
+const IC = {
+  trend:  '<polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/>',
+  delta:  '<path d="M7 4v14M7 18l-3-3M7 18l3-3"/><path d="M17 20V6M17 6l-3 3M17 6l3 3"/>',
+  inspect:'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/><polyline points="8.5 11 10.5 13 13.5 9"/>',
+  folder: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'
 };
-const PROJECT_ORDER = ['revops-forecasting-tool', 'forecast-variance-explainer',
-                       'deal-inspection', 'portfolio'];
+const PROJECT_INFO = {
+  'revops-forecasting-tool':     { name:'RevOps Forecasting Tool',     icon:'trend',
+    desc:'Pipeline forecasting that embeds into HubSpot as a CRM Card.' },
+  'forecast-variance-explainer': { name:'Forecast Variance Explainer', icon:'delta',
+    desc:'Explains the week\u2019s forecast move, deal by deal, in plain English.' },
+  'deal-inspection':             { name:'Deal Inspection',             icon:'inspect',
+    desc:'Tests whether a pipeline is real buying intent, from CRM evidence.' }
+};
+const PROJECT_ORDER = ['revops-forecasting-tool', 'forecast-variance-explainer', 'deal-inspection'];
+// the site itself lives in this repo but is not an experiment
+const HIDDEN_DIRS = new Set(['portfolio']);
 
 const EDU = [
   { k:"MSc",  t:"Queen's University Belfast", d:"Distinction", logo:"qub", url:"https://qub.ac.uk" },
@@ -280,24 +286,19 @@ const repoUrl = `https://github.com/${GH_USER}/${GH_REPO}`;
 
 function drawProjects(dirs) {
   document.getElementById('repos').innerHTML =
-    `<a class="repo-head" href="${repoUrl}" target="_blank" rel="noopener" data-tick>${esc(GH_REPO)}<span class="ar">&#8599;</span></a>
-     <div class="proj-list">` +
+    `<a class="repo-head" href="${repoUrl}" target="_blank" rel="noopener" data-tick>${esc(GH_REPO)}<span class="ar">&#8599;</span></a>` +
     dirs.map(dir => {
-      const i = PROJECT_INFO[dir] || { name: dir, lang: null, desc: '' };
-      const lang = i.lang
-        ? `<span><i class="dot" style="background:${esc(LANG_COLOR[i.lang] || '#8b949e')}"></i>${esc(i.lang)}</span>`
-        : '';
-      return `<a class="repo" href="${repoUrl}/tree/main/${esc(dir)}" target="_blank" rel="noopener" data-tick>
-        <span class="ar">&#8599;</span><span class="rname">${esc(i.name)}</span>
-        ${i.desc ? `<div class="rdesc">${esc(i.desc)}</div>` : ''}
-        <div class="rmeta">${lang}<span>${esc(dir)}/</span></div>
+      const i = PROJECT_INFO[dir] || { name: dir, icon: 'folder', desc: '' };
+      return `<a class="proj" href="${repoUrl}/tree/main/${esc(dir)}" target="_blank" rel="noopener" data-tick>
+        <span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[i.icon] || IC.folder}</svg></span>
+        <span class="pt"><h3>${esc(i.name)}</h3>${i.desc ? `<p>${esc(i.desc)}</p>` : ''}</span>
+        <span class="ar">&#8599;</span>
       </a>`;
-    }).join('') + `</div>`;
+    }).join('');
 }
 
-// Known directories render immediately, so the section is never empty, then
-// the live list replaces them. A failed or rate-limited call leaves the
-// fallback standing rather than blanking the section.
+// Known directories render first so the section is never empty, then the live
+// list replaces them. A failed or rate-limited call leaves the fallback standing.
 drawProjects(PROJECT_ORDER);
 
 (async () => {
@@ -305,7 +306,7 @@ drawProjects(PROJECT_ORDER);
     const r = await fetch(`https://api.github.com/repos/${GH_USER}/${GH_REPO}/contents/`);
     if (!r.ok) throw new Error(r.status);
     const dirs = (await r.json())
-      .filter(e => e.type === 'dir' && !e.name.startsWith('.'))   // skip .github, .claude
+      .filter(e => e.type === 'dir' && !e.name.startsWith('.') && !HIDDEN_DIRS.has(e.name))
       .map(e => e.name);
     if (!dirs.length) return;
     const rank = d => { const i = PROJECT_ORDER.indexOf(d); return i === -1 ? 99 : i; };
