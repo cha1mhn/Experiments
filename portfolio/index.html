@@ -27,7 +27,7 @@ body{
   padding:0 24px; overflow-x:hidden;
   transition:background .45s ease,color .45s ease;
 }
-main{max-width:680px;margin:0 auto;padding:20px 0 120px}
+main{max-width:640px;margin:0 auto;padding:12px 0 88px}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--ac);color:#fff}
 
@@ -44,20 +44,20 @@ a{color:inherit;text-decoration:none}
 #theme.spin{transform:rotate(180deg)}
 
 /* hero: the photo, the role, then one statement set large with air around it */
-.hero{padding-top:clamp(48px,10vh,104px)}
-.hero img.me{width:112px;height:112px;border-radius:50%;display:block;object-fit:cover;margin-bottom:30px;
+.hero{padding-top:clamp(32px,6vh,56px)}
+.hero img.me{width:88px;height:88px;border-radius:50%;display:block;object-fit:cover;margin-bottom:24px;
              box-shadow:0 0 0 1px var(--line);transition:transform .5s cubic-bezier(.22,1,.36,1)}
 .hero img.me:hover{transform:scale(1.04) rotate(-2deg)}
-.lede{font-size:clamp(28px,4.7vw,41px);font-weight:500;line-height:1.12;letter-spacing:-.036em;
-      max-width:21ch;text-wrap:balance;margin:0 0 20px}
-.sub{color:var(--dim);font-size:clamp(16px,2.1vw,19px);line-height:1.45;letter-spacing:-.015em;max-width:42ch}
+.lede{font-size:clamp(22px,3vw,26px);font-weight:400;line-height:1.3;letter-spacing:-.022em;
+      max-width:30ch;text-wrap:balance;margin:0 0 12px}
+.sub{color:var(--dim);font-size:16px;line-height:1.5;letter-spacing:-.011em;max-width:44ch}
 
-h2{font-size:13px;font-weight:400;color:var(--dim);margin:clamp(88px,13vh,136px) 0 10px;letter-spacing:.01em}
+h2{font-size:13px;font-weight:400;color:var(--dim);margin:clamp(64px,9vh,88px) 0 8px;letter-spacing:.01em}
 
 /* work */
 .list{border-top:1px solid var(--line)}
 .row{border-bottom:1px solid var(--line)}
-.hd-wrap{display:flex;align-items:center;gap:14px;padding:18px 0;
+.hd-wrap{display:flex;align-items:center;gap:14px;padding:15px 0;
          transition:opacity .3s,transform .35s cubic-bezier(.22,1,.36,1)}
 .hd{display:flex;gap:16px;align-items:center;flex:1;min-width:0;padding:0;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
 .hd .yr{color:var(--ac);font-size:13px;flex:none;width:68px;font-variant-numeric:tabular-nums;transition:letter-spacing .35s}
@@ -106,7 +106,7 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:clamp(88px,13vh,136px)
 .tools-lbl{align-self:center;color:var(--dim);font-size:13px;margin-right:6px}
 
 /* tools: same chip language as the org logos, one size down */
-.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:44px;align-items:center}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:32px;align-items:center}
 .tool{width:28px;height:28px;border-radius:20%;overflow:hidden;flex:none;position:relative;
       background:#fff;border:1px solid var(--line);
       transition:transform .25s cubic-bezier(.22,1,.36,1),border-color .25s}
@@ -132,7 +132,7 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:clamp(88px,13vh,136px)
 .repo-head .ar{margin-left:10px;transition:transform .3s cubic-bezier(.22,1,.36,1)}
 .repo-head:hover .ar{transform:translate(4px,-4px)}
 /* one row per experiment: icon chip, h3, one line, arrow */
-.proj{display:flex;align-items:center;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);
+.proj{display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);
       transition:transform .35s cubic-bezier(.22,1,.36,1)}
 .proj:hover{transform:translateX(4px)}
 .pi{flex:none;width:34px;height:34px;border-radius:20%;border:1px solid var(--line);display:grid;
@@ -147,7 +147,7 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:clamp(88px,13vh,136px)
 
 /* education */
 .links{border-top:1px solid var(--line)}
-.links div{display:flex;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.links div{display:flex;gap:16px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)}
 .links .k{color:var(--ac2);font-size:13px;flex:none;width:68px}
 .links .t{flex:1;min-width:0}
 .links .d{color:var(--dim);font-size:15px;text-align:right;flex:none}
@@ -158,34 +158,40 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:clamp(88px,13vh,136px)
 .in-link img{width:100%;height:100%;display:block}
 .in-link:hover{transform:translateY(-2px);box-shadow:0 3px 10px rgba(0,119,181,.28)}
 .top nav a.in-link::after{display:none}
-/* sign-off: the page ends on one large line and one action */
-footer{margin-top:clamp(96px,14vh,152px)}
-.sign{display:inline-flex;align-items:center;gap:.28em;font-size:clamp(34px,6.4vw,54px);font-weight:500;
-      letter-spacing:-.04em;line-height:1;color:var(--ink);transition:color .3s}
-.sign svg{width:.62em;height:.62em;fill:none;stroke:var(--ac2);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;
+/* sign-off: one quiet line */
+footer{margin-top:clamp(64px,9vh,88px)}
+.sign{display:inline-flex;align-items:center;gap:.5em;font-size:20px;font-weight:400;
+      letter-spacing:-.015em;line-height:1;color:var(--ink);transition:color .3s}
+.sign svg{width:.8em;height:.8em;fill:none;stroke:var(--ac2);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;
           transition:transform .35s cubic-bezier(.22,1,.36,1)}
-.sign .ar{font-size:.58em;color:var(--ac2);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.sign .ar{font-size:.8em;color:var(--ac2);transition:transform .35s cubic-bezier(.22,1,.36,1)}
 .sign:hover{color:var(--ac2)}
-.sign:hover svg{transform:translateY(-3px) rotate(-6deg)}
-.sign:hover .ar{transform:translate(6px,-6px)}
-.foot-meta{display:flex;align-items:center;gap:12px;margin-top:30px;color:var(--dim);font-size:14px}
+.sign:hover svg{transform:translateY(-2px) rotate(-6deg)}
+.sign:hover .ar{transform:translate(4px,-4px)}
+.foot-meta{display:flex;align-items:center;gap:12px;margin-top:20px;color:var(--dim);font-size:14px}
 .foot-in{width:24px;height:24px;border-radius:20%}
 
 /* scroll reveal: only when JS is running, so nothing is ever hidden without it */
-.js .rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.js .rv{opacity:0;transform:translateY(8px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
 .js .rv.in{opacity:1;transform:none}
 
+@media(max-width:700px){
+  .links div{flex-wrap:wrap;gap:0 12px}
+  .links .k{width:100%;margin-bottom:2px}
+  .links .t{flex:1 0 100%}
+  .links .d{text-align:left;flex:0 1 auto;margin-top:1px}
+}
 @media(max-width:560px){
   main{padding:8px 0 80px}
-  .hero img.me{width:92px;height:92px}
+  .hero img.me{width:76px;height:76px}
   .loc::before{display:none}                    /* the dot would start a wrapped line */
   .tools{gap:6px}
   .tool{width:26px;height:26px}
   .tools-lbl{margin-right:2px}
   .hd,.links div{flex-wrap:wrap;gap:0 12px}
-  .hd-wrap{gap:12px;padding:15px 0}
-  .proj{padding:15px 0}
-  .links div{padding:15px 0}
+  .hd-wrap{gap:12px;padding:14px 0}
+  .proj{padding:14px 0}
+  .links div{padding:14px 0}
   .hd .yr,.links .k{width:100%;margin-bottom:2px}
   .hd .co,.links .t{flex:1 0 100%}
   .hd .rl,.links .d{width:auto;text-align:left;flex:0 1 auto;margin-top:1px}
