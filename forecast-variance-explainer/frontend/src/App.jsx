@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Waterfall from './components/Waterfall.jsx';
 import Narrative from './components/Narrative.jsx';
 import DealTable from './components/DealTable.jsx';
@@ -89,6 +90,7 @@ export default function App() {
           <DealTable report={data.report} />
         </>
       )}
+      <Analytics />
     </div>
   );
 }

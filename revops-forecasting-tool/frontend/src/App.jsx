@@ -1,4 +1,5 @@
 import React from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Dashboard from './pages/Dashboard';
 import HubSpotCard from './pages/HubSpotCard';
 
@@ -19,6 +20,7 @@ export default function App() {
         body { margin: 0; background: ${view === 'card' ? '#fff' : '#F5F7FA'}; }
       `}</style>
       {view === 'card' ? <HubSpotCard /> : <Dashboard />}
+      <Analytics />
     </>
   );
 }
