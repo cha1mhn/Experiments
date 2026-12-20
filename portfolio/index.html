@@ -121,7 +121,6 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:56px 0 2px;letter-spac
 .repo{display:block;padding:14px 0;border-bottom:1px solid var(--line);
       transition:opacity .3s,transform .35s cubic-bezier(.22,1,.36,1)}
 .repo:hover{transform:translateX(4px)}
-#repos.hovering .repo:not(:hover){opacity:.28}
 .proj-list .repo:last-child{border-bottom:0;padding-bottom:6px}
 .repo .rname{color:var(--ac2);font-weight:500}
 .repo .ar,.repo-head .ar{color:var(--ac2);transition:transform .3s cubic-bezier(.22,1,.36,1)}
@@ -233,10 +232,20 @@ const TOOLS = [
 const GH_USER = 'cha1mhn';
 const GH_REPO = 'Experiments';
 const LANG_COLOR = { JavaScript:'#f1e05a', HTML:'#e34c26' };
-const PROJECTS = [
-  { name:'RevOps Forecasting Tool', dir:'revops-forecasting-tool', lang:'JavaScript',
-    desc:'Revenue forecasting that embeds into HubSpot as a CRM Card. Weighted pipeline, forecast categories, historical win-rate and trend-based methods.' }
-];
+// The directory list comes live from GitHub. This only supplies the wording,
+// so a new directory in the repo shows up on its own, named after itself.
+const PROJECT_INFO = {
+  'revops-forecasting-tool': { name:'RevOps Forecasting Tool', lang:'JavaScript',
+    desc:'Revenue forecasting that embeds into HubSpot as a CRM Card. Weighted pipeline, forecast categories, historical win-rate and trend-based methods.' },
+  'forecast-variance-explainer': { name:'Forecast Variance Explainer', lang:'JavaScript',
+    desc:'Takes two forecast snapshots and explains the move deal by deal, in English, so a number becomes three deals advancing or one slipping. Reads the forecasting tool\u2019s output with no mapping.' },
+  'deal-inspection': { name:'Deal Inspection', lang:'JavaScript',
+    desc:'Works out whether a pipeline is genuine buying intent, deal by deal, from evidence already in the CRM. Asks the six questions a RevOps lead asks in a pipeline review, and says so when the CRM cannot answer one.' },
+  'portfolio': { name:'This site', lang:'HTML',
+    desc:'One HTML file, one photo and a folder of logos. No framework and no build step.' }
+};
+const PROJECT_ORDER = ['revops-forecasting-tool', 'forecast-variance-explainer',
+                       'deal-inspection', 'portfolio'];
 
 const EDU = [
   { k:"MSc",  t:"Queen's University Belfast", d:"Distinction", logo:"qub", url:"https://qub.ac.uk" },
@@ -268,15 +277,41 @@ document.getElementById('tools').innerHTML = TOOLS.map(t =>
     alt="${t.n ? esc(t.n) : ''}" width="28" height="28" loading="lazy" /></span>`).join('');
 
 const repoUrl = `https://github.com/${GH_USER}/${GH_REPO}`;
-document.getElementById('repos').innerHTML =
-  `<a class="repo-head" href="${repoUrl}" target="_blank" rel="noopener" data-tick>${esc(GH_REPO)}<span class="ar">&#8599;</span></a>
-   <div class="proj-list">` +
-  PROJECTS.map(pr => `
-    <a class="repo" href="${repoUrl}/tree/main/${esc(pr.dir)}" target="_blank" rel="noopener" data-tick>
-      <span class="ar">&#8599;</span><span class="rname">${esc(pr.name)}</span>
-      <div class="rdesc">${esc(pr.desc)}</div>
-      <div class="rmeta"><span><i class="dot" style="background:${esc(LANG_COLOR[pr.lang])}"></i>${esc(pr.lang)}</span><span>${esc(pr.dir)}/</span></div>
-    </a>`).join('') + `</div>`;
+
+function drawProjects(dirs) {
+  document.getElementById('repos').innerHTML =
+    `<a class="repo-head" href="${repoUrl}" target="_blank" rel="noopener" data-tick>${esc(GH_REPO)}<span class="ar">&#8599;</span></a>
+     <div class="proj-list">` +
+    dirs.map(dir => {
+      const i = PROJECT_INFO[dir] || { name: dir, lang: null, desc: '' };
+      const lang = i.lang
+        ? `<span><i class="dot" style="background:${esc(LANG_COLOR[i.lang] || '#8b949e')}"></i>${esc(i.lang)}</span>`
+        : '';
+      return `<a class="repo" href="${repoUrl}/tree/main/${esc(dir)}" target="_blank" rel="noopener" data-tick>
+        <span class="ar">&#8599;</span><span class="rname">${esc(i.name)}</span>
+        ${i.desc ? `<div class="rdesc">${esc(i.desc)}</div>` : ''}
+        <div class="rmeta">${lang}<span>${esc(dir)}/</span></div>
+      </a>`;
+    }).join('') + `</div>`;
+}
+
+// Known directories render immediately, so the section is never empty, then
+// the live list replaces them. A failed or rate-limited call leaves the
+// fallback standing rather than blanking the section.
+drawProjects(PROJECT_ORDER);
+
+(async () => {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${GH_USER}/${GH_REPO}/contents/`);
+    if (!r.ok) throw new Error(r.status);
+    const dirs = (await r.json())
+      .filter(e => e.type === 'dir' && !e.name.startsWith('.'))   // skip .github, .claude
+      .map(e => e.name);
+    if (!dirs.length) return;
+    const rank = d => { const i = PROJECT_ORDER.indexOf(d); return i === -1 ? 99 : i; };
+    drawProjects(dirs.sort((a, b) => rank(a) - rank(b) || a.localeCompare(b)));
+  } catch (e) { /* keep the fallback */ }
+})();
 
 document.getElementById('edu').innerHTML = EDU.map(e => `
   <div>${chip(e, e.t)}<span class="k">${esc(e.k)}</span
@@ -327,7 +362,7 @@ const fx = {
 // Hover-dim only where there is a real pointer. On touch, pointerenter fires
 // on tap and pointerleave never does, which would leave every other row at 28%.
 if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
-  document.querySelectorAll('.list, .links, #repos').forEach(l => {
+  document.querySelectorAll('.list, .links').forEach(l => {
     l.addEventListener('pointerenter', () => l.classList.add('hovering'));
     l.addEventListener('pointerleave', () => l.classList.remove('hovering'));
   });
