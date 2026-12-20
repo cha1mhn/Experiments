@@ -45,7 +45,7 @@ a{color:inherit;text-decoration:none}
 #theme.spin{transform:rotate(180deg)}
 
 /* intro */
-.lede{font-size:20px;line-height:1.38;letter-spacing:-.02em;margin-bottom:14px;max-width:36ch}
+.lede{font-size:20px;line-height:1.38;letter-spacing:-.02em;margin-bottom:14px;max-width:38ch;text-wrap:balance}
 .lede span{color:var(--dim)}
 .now{color:var(--dim);font-size:15px;max-width:52ch}
 .now b{font-weight:500;color:var(--ac)}
@@ -91,8 +91,28 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:56px 0 2px;letter-spac
 .row.open .body-in{opacity:1;transform:none}
 .body-in p{color:var(--dim);font-size:15px;line-height:1.55;margin:0;max-width:56ch}
 
+/* hero: role line, actions, stack label */
+.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-bottom:18px;
+         color:var(--dim);font-size:14px}
+.logo.sm{width:26px;height:26px}
+.co-link{color:var(--ac);font-weight:500;transition:opacity .25s}
+.co-link:hover{opacity:.75;text-decoration:underline;text-underline-offset:3px}
+.loc{display:inline-flex;align-items:center;gap:5px}
+.loc::before{content:"";width:3px;height:3px;border-radius:50%;background:var(--line);margin-right:7px}
+.loc svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:9px;font-size:14px;font-weight:500;
+     border:1px solid var(--line);color:var(--ink);
+     transition:transform .25s cubic-bezier(.22,1,.36,1),border-color .25s,background .25s,color .25s}
+.btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.btn img{width:18px;height:18px;border-radius:20%;display:block}
+.btn:hover{transform:translateY(-2px);border-color:var(--ac2)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.primary:hover{background:var(--ac2);border-color:var(--ac2);color:#fff}
+.tools-lbl{align-self:center;color:var(--dim);font-size:13px;margin-right:6px}
+
 /* tools: same chip language as the org logos, one size down */
-.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px;align-items:center}
 .tool{width:28px;height:28px;border-radius:20%;overflow:hidden;flex:none;position:relative;
       background:#fff;border:1px solid var(--line);
       transition:transform .25s cubic-bezier(.22,1,.36,1),border-color .25s}
@@ -157,6 +177,10 @@ footer a:hover{opacity:.7}
   main{padding:56px 0 64px}
   .lede{font-size:18.5px;max-width:none}
   .top img.me{width:68px;height:68px}
+  .loc::before{display:none}                    /* the dot would start a wrapped line */
+  .tools{gap:6px}
+  .tool{width:26px;height:26px}
+  .tools-lbl{margin-right:2px}
   .hd,.links div{flex-wrap:wrap;gap:0 12px}
   .hd-wrap{gap:12px}
   .hd .yr,.links .k{width:100%;margin-bottom:2px}
@@ -182,18 +206,27 @@ footer a:hover{opacity:.7}
     </nav>
   </div>
 
-  <p class="lede fade" style="animation-delay:.14s">
-    I build the systems sales, marketing and partner teams run on.
-    <span>HubSpot architecture, data, routing, attribution, and an AI layer
-    over the top.</span>
+  <div class="eyebrow fade" style="animation-delay:.1s">
+    <a class="logo sm" href="https://www.iplicit.com" target="_blank" rel="noopener" aria-label="iplicit website" data-tick><img src="logos/iplicit.png" alt="iplicit" width="24" height="24" /></a>
+    <span>Senior Revenue Operations Analyst at <a class="co-link" href="https://www.iplicit.com" target="_blank" rel="noopener" data-tick>iplicit</a></span>
+    <span class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>London</span>
+  </div>
+
+  <p class="lede fade" style="animation-delay:.16s">
+    I build the revenue systems that sales, marketing and partner teams run on.
+    <span>HubSpot architecture, data, routing and attribution, with an AI layer on top.</span>
   </p>
 
   <p class="now fade" style="animation-delay:.22s">
-    Senior Revenue Operations Analyst at <b>iplicit</b> in London.
-    HubSpot at the centre, Claude across everything that touches it.
+    Built around HubSpot, with Claude across everything that touches it.
   </p>
 
-  <div class="tools fade" id="tools" style="animation-delay:.28s"></div>
+  <div class="cta fade" style="animation-delay:.26s">
+    <a class="btn primary" href="https://www.linkedin.com/in/chaitanyamohan/" target="_blank" rel="noopener" data-tick>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.8A8 8 0 1 1 21 12z"/></svg>Say hello</a>
+  </div>
+
+  <div class="tools fade" id="tools" style="animation-delay:.3s"></div>
 
   <h2 class="fade" style="animation-delay:.34s">Work</h2>
   <div class="list fade" id="work" style="animation-delay:.34s"></div>
@@ -216,7 +249,7 @@ footer a:hover{opacity:.7}
 /* ---- content ---- */
 const WORK = [
   { yr:"Now",     co:"iplicit", rl:"Senior RevOps Analyst",
-    logo:"iplicit", url:"https://iplicit.com",
+    logo:"iplicit", url:"https://www.iplicit.com",
     note:"I run revenue operations end to end: the CRM, the data and the AI layer across the stack. That means one qualification standard for the sales team, a clear view of why deals are lost, partner referrals tracked properly, and attribution across the funnel." },
   { yr:"2024-25", co:"ProsperoHub", rl:"RevOps Consultant",
     logo:"prosperohub", url:"https://prosperohub.com",
@@ -293,7 +326,7 @@ document.getElementById('work').innerHTML = WORK.map(w => `
     <div class="body"><div class="body-in"><p>${esc(w.note)}</p></div></div>
   </div>`).join('');
 
-document.getElementById('tools').innerHTML = TOOLS.map(t =>
+document.getElementById('tools').innerHTML = '<span class="tools-lbl">Stack</span>' + TOOLS.map(t =>
   `<span class="tool"${t.n ? ` data-tip="${esc(t.n)}"` : ''}><img src="tools/${esc(t.f)}.png"
     alt="${t.n ? esc(t.n) : ''}" width="28" height="28" loading="lazy" /></span>`).join('');
 
