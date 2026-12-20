@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
 /* rust and teal sit opposite each other on the wheel: rust carries the work,
    teal carries everything you can click through to. */
@@ -26,37 +27,37 @@ body{
   padding:0 24px; overflow-x:hidden;
   transition:background .45s ease,color .45s ease;
 }
-main{max-width:600px;margin:0 auto;padding:84px 0 72px}
+main{max-width:640px;margin:0 auto;padding:12px 0 88px}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--ac);color:#fff}
 
-/* header */
-.top{display:flex;align-items:center;gap:12px;margin-bottom:64px}
-.top img{width:40px;height:40px;border-radius:50%;display:block;transition:transform .45s cubic-bezier(.22,1,.36,1)}
-.top img:hover{transform:scale(1.08) rotate(-3deg)}
-.top .nm{font-weight:500}
-.top nav{margin-left:auto;display:flex;align-items:center;gap:16px}
+/* header: a wordmark and two icons, nothing else */
+.top{display:flex;align-items:center;gap:16px;padding:18px 0}
+.top .nm{font-weight:500;font-size:17px;letter-spacing:-.02em}
+.top nav{margin-left:auto;display:flex;align-items:center;gap:14px}
 .top nav a,.top button{position:relative;color:var(--dim);font:inherit;font-size:14px;background:none;border:0;padding:0;cursor:pointer;transition:color .25s,transform .35s}
 .top nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-3px;height:1px;background:var(--ac2);transition:right .3s cubic-bezier(.22,1,.36,1)}
 .top nav a:hover{color:var(--ac2)}
 .top nav a:hover::after{right:0}
 .top button:hover{color:var(--ac2)}
-#snd.on{color:var(--ac2)}
-#theme{transition:transform .5s cubic-bezier(.22,1,.36,1),color .25s}
+#theme{display:grid;place-items:center;transition:transform .5s cubic-bezier(.22,1,.36,1),color .25s}
 #theme.spin{transform:rotate(180deg)}
 
-/* intro */
-.lede{font-size:23px;line-height:1.32;letter-spacing:-.024em;margin-bottom:16px;max-width:31ch}
-.lede span{color:var(--dim)}
-.now{color:var(--dim);font-size:16px;max-width:50ch}
-.now b{font-weight:500;color:var(--ac)}
+/* hero: the photo, the role, then one statement set large with air around it */
+.hero{padding-top:clamp(32px,6vh,56px)}
+.hero img.me{width:88px;height:88px;border-radius:50%;display:block;object-fit:cover;margin-bottom:24px;
+             box-shadow:0 0 0 1px var(--line);transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.hero img.me:hover{transform:scale(1.04) rotate(-2deg)}
+.lede{font-size:clamp(22px,3vw,26px);font-weight:400;line-height:1.3;letter-spacing:-.022em;
+      max-width:30ch;text-wrap:balance;margin:0 0 12px}
+.sub{color:var(--dim);font-size:16px;line-height:1.5;letter-spacing:-.011em;max-width:44ch}
 
-h2{font-size:13px;font-weight:400;color:var(--dim);margin:56px 0 2px;letter-spacing:.01em}
+h2{font-size:13px;font-weight:400;color:var(--dim);margin:clamp(64px,9vh,88px) 0 8px;letter-spacing:.01em}
 
 /* work */
 .list{border-top:1px solid var(--line)}
 .row{border-bottom:1px solid var(--line)}
-.hd-wrap{display:flex;align-items:center;gap:14px;padding:13px 0;
+.hd-wrap{display:flex;align-items:center;gap:14px;padding:15px 0;
          transition:opacity .3s,transform .35s cubic-bezier(.22,1,.36,1)}
 .hd{display:flex;gap:16px;align-items:center;flex:1;min-width:0;padding:0;background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
 .hd .yr{color:var(--ac);font-size:13px;flex:none;width:68px;font-variant-numeric:tabular-nums;transition:letter-spacing .35s}
@@ -92,8 +93,20 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:56px 0 2px;letter-spac
 .row.open .body-in{opacity:1;transform:none}
 .body-in p{color:var(--dim);font-size:15px;line-height:1.55;margin:0;max-width:56ch}
 
+/* hero: role line, actions, stack label */
+.eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-bottom:22px;
+         color:var(--dim);font-size:14px}
+.logo.sm{width:26px;height:26px}
+.co-link{color:var(--ac);font-weight:500;transition:opacity .25s}
+.co-link:hover{opacity:.75;text-decoration:underline;text-underline-offset:3px}
+.loc{display:inline-flex;align-items:center;gap:5px}
+.loc::before{content:"";width:3px;height:3px;border-radius:50%;background:var(--line);margin-right:7px}
+.lt{font-variant-numeric:tabular-nums;opacity:.8}
+.loc svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tools-lbl{align-self:center;color:var(--dim);font-size:13px;margin-right:6px}
+
 /* tools: same chip language as the org logos, one size down */
-.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:32px;align-items:center}
 .tool{width:28px;height:28px;border-radius:20%;overflow:hidden;flex:none;position:relative;
       background:#fff;border:1px solid var(--line);
       transition:transform .25s cubic-bezier(.22,1,.36,1),border-color .25s}
@@ -104,64 +117,81 @@ h2{font-size:13px;font-weight:400;color:var(--dim);margin:56px 0 2px;letter-spac
 /* tooltip only on pointer devices: a nowrap absolute pseudo-element counts
    toward document scrollWidth even at zero opacity */
 @media (hover:hover) and (pointer:fine){
-  .tool::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 7px);
+  .tool[data-tip]::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 7px);
     transform:translateX(-50%) translateY(3px);white-space:nowrap;
     background:var(--ink);color:var(--bg);font-size:11.5px;padding:4px 8px;border-radius:5px;
     opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:5}
-  .tool:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
+  .tool[data-tip]:hover::after{opacity:1;transform:translateX(-50%) translateY(0)}
 }
 
-/* projects: grouped by what the work is for, so the list stays readable as
-   it grows. No language dot and no directory path — that detail belongs on
-   GitHub, and on a page this size it read as clutter. */
+/* projects: the repo, then what lives inside it */
 #repos{border-top:1px solid var(--line)}
-.repo-head{display:flex;align-items:center;padding:14px 0 10px;color:var(--ac2);font-weight:500;
+.repo-head{display:flex;align-items:center;padding:14px 0 6px;color:var(--ac2);font-weight:500;
            transition:transform .3s cubic-bezier(.22,1,.36,1)}
 .repo-head:hover{transform:translateX(4px)}
-.repo-head .ar{margin-left:10px}
-
-.cat{margin-top:26px}
-.cat:first-of-type{margin-top:8px}
-.cat-hd{display:flex;align-items:center;gap:8px;color:var(--dim);
-        font-size:11px;font-weight:500;letter-spacing:.09em;text-transform:uppercase}
-.cat-hd svg{flex:none;opacity:.75}
-.cat-list{margin-top:2px}
-
-.repo{display:flex;align-items:baseline;gap:10px;padding:5px 0;
-      transition:opacity .3s,transform .35s cubic-bezier(.22,1,.36,1)}
-.repo:hover{transform:translateX(4px)}
-#repos.hovering .repo:not(:hover){opacity:.32}
-.repo .rname{color:var(--ac2);font-weight:450;flex:none;font-size:14.5px}
-.repo .rdesc{color:var(--dim);font-size:13px;line-height:1.45;min-width:0;
-             overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.repo .ar,.repo-head .ar{color:var(--ac2);transition:transform .3s cubic-bezier(.22,1,.36,1)}
-.repo .ar{margin-left:auto;flex:none;opacity:0}
-.repo:hover .ar{opacity:1}
-.repo:hover .ar,.repo-head:hover .ar{transform:translate(4px,-4px)}
-
-/* Narrow screens have no room for name and summary on one line. */
-@media (max-width:620px){
-  .repo{display:block;padding:9px 0}
-  .repo .rdesc{white-space:normal;margin-top:2px}
-  .repo .ar{float:right;opacity:1;margin-left:0}
-}
+.repo-head .ar{margin-left:10px;transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.repo-head:hover .ar{transform:translate(4px,-4px)}
+/* one row per experiment: icon chip, h3, one line, arrow */
+.proj{display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);
+      transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.proj:hover{transform:translateX(4px)}
+.pi{flex:none;width:34px;height:34px;border-radius:20%;border:1px solid var(--line);display:grid;
+    place-items:center;color:var(--ac2);transition:border-color .25s,background .25s}
+.proj:hover .pi{border-color:var(--ac2);background:color-mix(in srgb,var(--ac2) 8%,var(--bg))}
+.pi svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pt{flex:1;min-width:0}
+.pt h3{font:inherit;font-size:15.5px;font-weight:500;letter-spacing:-.011em;margin:0}
+.pt p{color:var(--dim);font-size:14px;margin:2px 0 0}
+.proj .ar{flex:none;color:var(--ac2);transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.proj:hover .ar{transform:translate(4px,-4px)}
 
 /* education */
 .links{border-top:1px solid var(--line)}
-.links div{display:flex;gap:16px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+.links div{display:flex;gap:16px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)}
 .links .k{color:var(--ac2);font-size:13px;flex:none;width:68px}
 .links .t{flex:1;min-width:0}
 .links .d{color:var(--dim);font-size:15px;text-align:right;flex:none}
 
-footer{margin-top:64px;color:var(--dim);font-size:14px}
-footer a{color:var(--ac2);transition:opacity .25s}
-footer a:hover{opacity:.7}
+/* LinkedIn mark: the supplied logo as a 20%-rounded chip, like the others */
+.in-link{flex:none;display:block;width:30px;height:30px;border-radius:20%;overflow:hidden;
+         transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s}
+.in-link img{width:100%;height:100%;display:block}
+.in-link:hover{transform:translateY(-2px);box-shadow:0 3px 10px rgba(0,119,181,.28)}
+.top nav a.in-link::after{display:none}
+/* sign-off: one quiet line */
+footer{margin-top:clamp(64px,9vh,88px)}
+.sign{display:inline-flex;align-items:center;gap:.5em;font-size:20px;font-weight:400;
+      letter-spacing:-.015em;line-height:1;color:var(--ink);transition:color .3s}
+.sign svg{width:.8em;height:.8em;fill:none;stroke:var(--ac2);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;
+          transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.sign .ar{font-size:.8em;color:var(--ac2);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.sign:hover{color:var(--ac2)}
+.sign:hover svg{transform:translateY(-2px) rotate(-6deg)}
+.sign:hover .ar{transform:translate(4px,-4px)}
+.foot-meta{display:flex;align-items:center;gap:12px;margin-top:20px;color:var(--dim);font-size:14px}
+.foot-in{width:24px;height:24px;border-radius:20%}
 
+/* scroll reveal: only when JS is running, so nothing is ever hidden without it */
+.js .rv{opacity:0;transform:translateY(8px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.js .rv.in{opacity:1;transform:none}
+
+@media(max-width:700px){
+  .links div{flex-wrap:wrap;gap:0 12px}
+  .links .k{width:100%;margin-bottom:2px}
+  .links .t{flex:1 0 100%}
+  .links .d{text-align:left;flex:0 1 auto;margin-top:1px}
+}
 @media(max-width:560px){
-  main{padding:56px 0 64px}
-  .lede{font-size:21px;max-width:none}
+  main{padding:8px 0 80px}
+  .hero img.me{width:76px;height:76px}
+  .loc::before{display:none}                    /* the dot would start a wrapped line */
+  .tools{gap:6px}
+  .tool{width:26px;height:26px}
+  .tools-lbl{margin-right:2px}
   .hd,.links div{flex-wrap:wrap;gap:0 12px}
-  .hd-wrap{gap:12px}
+  .hd-wrap{gap:12px;padding:14px 0}
+  .proj{padding:14px 0}
+  .links div{padding:14px 0}
   .hd .yr,.links .k{width:100%;margin-bottom:2px}
   .hd .co,.links .t{flex:1 0 100%}
   .hd .rl,.links .d{width:auto;text-align:left;flex:0 1 auto;margin-top:1px}
@@ -176,102 +206,106 @@ footer a:hover{opacity:.7}
 <body>
 <main>
 
-  <div class="top fade" style="animation-delay:.05s">
-    <img src="chai.webp" alt="Chai" width="40" height="40" />
+  <header class="top fade" style="animation-delay:.05s">
     <span class="nm">Chai</span>
     <nav>
-      <a href="https://www.linkedin.com/in/chaitanyamohan/" target="_blank" rel="noopener" data-tick>LinkedIn</a>
-      <button id="snd" class="on" aria-label="Toggle sound" aria-pressed="true">&#9834;</button>
-      <button id="theme" aria-label="Toggle theme">&#9680;</button>
+      <a class="in-link" href="https://www.linkedin.com/in/chaitanyamohan/" target="_blank" rel="noopener" aria-label="LinkedIn" data-tick><img src="logos/linkedin.png" alt="LinkedIn" width="30" height="30" /></a>
+      <button id="theme" aria-label="Toggle theme"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg></button>
     </nav>
-  </div>
+  </header>
 
-  <p class="lede fade" style="animation-delay:.14s">
-    I build the systems sales, marketing and partner teams run on.
-    <span>HubSpot architecture, data, routing, attribution, and an AI layer
-    over the top.</span>
-  </p>
+  <section class="hero">
+    <img class="me fade" style="animation-delay:.1s" src="chai.webp" alt="Chai" width="112" height="112" />
 
-  <p class="now fade" style="animation-delay:.22s">
-    Senior Revenue Operations Analyst at <b>iplicit</b> in London.
-    HubSpot at the centre, Claude across everything that touches it.
-  </p>
+    <div class="eyebrow fade" style="animation-delay:.16s">
+      <a class="logo sm" href="https://www.iplicit.com" target="_blank" rel="noopener" aria-label="iplicit website" data-tick><img src="logos/iplicit.png" alt="iplicit" width="26" height="26" /></a>
+      <span>Senior Revenue Operations Analyst at <a class="co-link" href="https://www.iplicit.com" target="_blank" rel="noopener" data-tick>iplicit</a></span>
+      <span class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>London <span class="lt" id="lt"></span></span>
+    </div>
 
-  <div class="tools fade" id="tools" style="animation-delay:.28s"></div>
+    <h1 class="lede fade" style="animation-delay:.22s">I build the revenue systems that sales, marketing and partner teams run on.</h1>
+    <p class="sub fade" style="animation-delay:.28s">HubSpot architecture, data, routing and attribution, with an AI layer on top.</p>
 
-  <h2 class="fade" style="animation-delay:.34s">Work</h2>
-  <div class="list fade" id="work" style="animation-delay:.34s"></div>
+    <div class="tools fade" id="tools" style="animation-delay:.34s"></div>
+  </section>
 
-  <h2>Projects</h2>
-  <div id="repos"></div>
+  <h2 class="rv">Work</h2>
+  <div class="list rv" id="work"></div>
 
-  <h2>Education</h2>
-  <div class="links" id="edu"></div>
+  <h2 class="rv">Projects</h2>
+  <div id="repos" class="rv"></div>
 
-  <footer>London. <a href="https://www.linkedin.com/in/chaitanyamohan/" target="_blank" rel="noopener" data-tick>Say hello</a>.</footer>
+  <h2 class="rv">Education</h2>
+  <div class="links rv" id="edu"></div>
+
+  <footer class="rv">
+    <a class="sign" href="https://www.linkedin.com/in/chaitanyamohan/" target="_blank" rel="noopener" data-tick>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.8A8 8 0 1 1 21 12z"/></svg>Say hello<span class="ar">&#8599;</span></a>
+    <div class="foot-meta">
+      <span>London</span>
+      <a class="in-link foot-in" href="https://www.linkedin.com/in/chaitanyamohan/" target="_blank" rel="noopener" aria-label="LinkedIn" data-tick><img src="logos/linkedin.png" alt="LinkedIn" width="24" height="24" /></a>
+    </div>
+  </footer>
 </main>
 
 <script>
 /* ---- content ---- */
 const WORK = [
   { yr:"Now",     co:"iplicit", rl:"Senior RevOps Analyst",
-    logo:"iplicit", url:"https://iplicit.com",
-    note:"I own the GTM stack: HubSpot, Clay, Apollo, HockeyStack, Introw and Default, with Claude as the AI layer across them. MEDDICC qualification built into HubSpot with AI-notetaker flags so every AE works to one deal standard, a closed-lost intelligence programme, automatic full-or-influenced classification for ISV referral leads, and multi-touch attribution in HockeyStack. Plus a library of Claude apps wired into those tools." },
+    logo:"iplicit", url:"https://www.iplicit.com",
+    note:"I run revenue operations end to end: the CRM, the data and the AI layer across the stack. That means one qualification standard for the sales team, a clear view of why deals are lost, partner referrals tracked properly, and attribution across the funnel." },
   { yr:"2024-25", co:"ProsperoHub", rl:"RevOps Consultant",
     logo:"prosperohub", url:"https://prosperohub.com",
-    note:"Client delivery for a HubSpot Elite Partner across the CMS, Sales, Marketing, Service and Operations Hubs. Strategy sessions through to implementation, training and adoption. Also ran internal platform onboarding and improved how clients get onboarded." },
+    note:"Ran RevOps delivery for clients of a HubSpot Elite Partner, from strategy through implementation to training and adoption. Also improved how new clients get onboarded." },
   { yr:"2022-24", co:"Zeni", rl:"Senior RevOps Analyst",
     logo:"zeni", url:"https://zeni.ai",
-    note:"Sat across marketing, sales, CS, partnerships and implementation. Co-built the RevOps ticketing system and cleared 100+ tickets alongside two or three cross-team projects a quarter, ran an advanced HubSpot CRM with custom integrations, and owned the dashboards and month-end reporting the exec team ran on." },
+    note:"In-house RevOps at a US startup, working across marketing, sales, success and partnerships. Ran the CRM and its integrations, co-built the RevOps request system and owned the reporting the exec team used each month." },
   { yr:"2020-22", co:"DCKAP", rl:"PMM, Business Analyst",
     logo:"dckap", url:"https://dckap.com",
-    note:"Product marketing first: messaging, positioning, launch, and 4x the digital footprint in eight months. Then business analysis, joining storefronts like Magento and Shopify to ERPs including Epicor P21 and NetSuite, keeping data straight across 15+ platforms and leading eight people on a build that lifted operational efficiency 15%." },
+    note:"Started in product marketing and grew the digital footprint 4x in eight months. Moved into business analysis, connecting e-commerce storefronts to ERPs, and led a team of eight on a build that lifted operational efficiency 15%." },
   { yr:"2020",    co:"Finner", rl:"Associate PM",
     logo:"finner", url:"https://in.linkedin.com/company/thefinner",
-    note:"Early days. Marketing first, then product." }
+    note:"Started as a marketing intern and moved into product." }
 ];
 
+// n is omitted where the brand is unconfirmed: those chips get no tooltip
+// and no alt text, rather than labelling a logo wrongly
 const TOOLS = [
-  { n:'HubSpot',     f:'hubspot'     },
-  { n:'Claude',      f:'claude'      },
-  { n:'Clay',        f:'clay'        },
-  { n:'Zapier',      f:'zapier'      },
-  { n:'Default',     f:'default'     },
-  { n:'HockeyStack', f:'hockeystack' }
+  { n:'HubSpot',     f:'hubspot'       },
+  { n:'Claude',      f:'claude'        },
+  { n:'Clay',        f:'clay'          },
+  { n:'Zapier',      f:'zapier'        },
+  { n:'Default',     f:'default'       },
+  { n:'HockeyStack', f:'hockeystack'   },
+  {                  f:'tool-arcs'     },
+  {                  f:'tool-nodes'    },
+  {                  f:'tool-asterisk' }
 ];
 
 const GH_USER = 'cha1mhn';
 const GH_REPO = 'Experiments';
-/* Categories, in the order they appear. `k` is what a project card's `cat`
-   field holds; a card with an unknown or missing cat falls to the last one,
-   so a new project never disappears from the page. Icons are 16px line
-   glyphs drawn in the current text colour — no icon font, no extra request. */
-const ICON = {
-  sales:     '<polyline points="2 11 6.5 6.5 9.5 9.5 14 5"/><polyline points="10.5 5 14 5 14 8.5"/>',
-  marketing: '<path d="M3 6.5v3a1 1 0 0 0 1 1h1.6L10 13.4V2.6L5.6 5.5H4a1 1 0 0 0-1 1Z"/><path d="M12.4 6a2.6 2.6 0 0 1 0 4"/>',
-  data:      '<line x1="3.5" y1="13" x2="3.5" y2="8.5"/><line x1="8" y1="13" x2="8" y2="3.5"/><line x1="12.5" y1="13" x2="12.5" y2="10"/>',
-  ops:       '<line x1="2.5" y1="5.5" x2="13.5" y2="5.5"/><line x1="2.5" y1="10.5" x2="13.5" y2="10.5"/><circle cx="6" cy="5.5" r="1.7"/><circle cx="10" cy="10.5" r="1.7"/>',
-  other:     '<circle cx="5" cy="5" r="1.3"/><circle cx="11" cy="5" r="1.3"/><circle cx="5" cy="11" r="1.3"/><circle cx="11" cy="11" r="1.3"/>'
+// Directories come live from GitHub. This supplies the wording and the icon,
+// so a new directory still shows up on its own, named after itself.
+const IC = {
+  trend:  '<polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/>',
+  delta:  '<path d="M7 4v14M7 18l-3-3M7 18l3-3"/><path d="M17 20V6M17 6l-3 3M17 6l3 3"/>',
+  inspect:'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/><polyline points="8.5 11 10.5 13 13.5 9"/>',
+  folder: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'
 };
-const CATEGORIES = [
-  { k:'sales',     label:'Sales' },
-  { k:'marketing', label:'Marketing' },
-  { k:'data',      label:'Data & reporting' },
-  { k:'ops',       label:'Operations' },
-  { k:'other',     label:'Other' }
-];
-
-const PROJECTS = [
-  { name:'Deal Inspection', dir:'deal-inspection', cat:'sales',
-    desc:'Whether the pipeline is real buying intent, from evidence already in the CRM.' },
-  { name:'RevOps Forecasting Tool', dir:'revops-forecasting-tool', cat:'sales',
-    desc:'Revenue forecasting embedded in HubSpot as a CRM Card.' },
-  { name:'Forecast Variance Explainer', dir:'forecast-variance-explainer', cat:'sales',
-    desc:'What moved the forecast this week, deal by deal.' }
-];
+const PROJECT_INFO = {
+  'revops-forecasting-tool':     { name:'RevOps Forecasting Tool',     icon:'trend',
+    desc:'Pipeline forecasting that embeds into HubSpot as a CRM Card.' },
+  'forecast-variance-explainer': { name:'Forecast Variance Explainer', icon:'delta',
+    desc:'Explains the week\u2019s forecast move, deal by deal, in plain English.' },
+  'deal-inspection':             { name:'Deal Inspection',             icon:'inspect',
+    desc:'Tests whether a pipeline is real buying intent, from CRM evidence.' }
+};
+const PROJECT_ORDER = ['revops-forecasting-tool', 'forecast-variance-explainer', 'deal-inspection'];
+// the site itself lives in this repo but is not an experiment
+const HIDDEN_DIRS = new Set(['portfolio']);
 
 const EDU = [
-  { k:"MSc",  t:"Queen's University Belfast", d:"Distinction", logo:"qub", url:"https://qub.ac.uk" },
+  { k:"MSc",  t:"Queen's University Belfast", d:"Strategy &amp; Operations", logo:"qub", url:"https://qub.ac.uk" },
   { k:"Exec", t:"POLIMI Graduate School of Management", d:"Leadership &amp; Strategy", logo:"polimi", url:"https://gsom.polimi.it" },
   { k:"BA",   t:"University of Nottingham", d:"Politics &amp; IR", logo:"nottingham", url:"https://nottingham.ac.uk" }
 ];
@@ -295,86 +329,76 @@ document.getElementById('work').innerHTML = WORK.map(w => `
     <div class="body"><div class="body-in"><p>${esc(w.note)}</p></div></div>
   </div>`).join('');
 
-document.getElementById('tools').innerHTML = TOOLS.map(t =>
-  `<span class="tool" data-tip="${esc(t.n)}"><img src="tools/${esc(t.f)}.png"
-    alt="${esc(t.n)}" width="28" height="28" loading="lazy" /></span>`).join('');
+document.getElementById('tools').innerHTML = '<span class="tools-lbl">Stack</span>' + TOOLS.map(t =>
+  `<span class="tool"${t.n ? ` data-tip="${esc(t.n)}"` : ''}><img src="tools/${esc(t.f)}.png"
+    alt="${t.n ? esc(t.n) : ''}" width="28" height="28" loading="lazy" /></span>`).join('');
 
 const repoUrl = `https://github.com/${GH_USER}/${GH_REPO}`;
 
-const catIcon = k => `<svg width="16" height="16" viewBox="0 0 16 16" fill="none"
-  stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"
-  aria-hidden="true">${ICON[k] || ICON.other}</svg>`;
+function drawProjects(dirs) {
+  document.getElementById('repos').innerHTML =
+    `<a class="repo-head" href="${repoUrl}" target="_blank" rel="noopener" data-tick>${esc(GH_REPO)}<span class="ar">&#8599;</span></a>` +
+    dirs.map(dir => {
+      const i = PROJECT_INFO[dir] || { name: dir, icon: 'folder', desc: '' };
+      return `<a class="proj" href="${repoUrl}/tree/main/${esc(dir)}" target="_blank" rel="noopener" data-tick>
+        <span class="pi"><svg viewBox="0 0 24 24" aria-hidden="true">${IC[i.icon] || IC.folder}</svg></span>
+        <span class="pt"><h3>${esc(i.name)}</h3>${i.desc ? `<p>${esc(i.desc)}</p>` : ''}</span>
+        <span class="ar">&#8599;</span>
+      </a>`;
+    }).join('');
+}
 
-const known = new Set(CATEGORIES.map(c => c.k));
-const bucket = pr => (known.has(pr.cat) ? pr.cat : 'other');
+// Known directories render first so the section is never empty, then the live
+// list replaces them. A failed or rate-limited call leaves the fallback standing.
+drawProjects(PROJECT_ORDER);
 
-document.getElementById('repos').innerHTML =
-  `<a class="repo-head" href="${repoUrl}" target="_blank" rel="noopener" data-tick>${esc(GH_REPO)}<span class="ar">&#8599;</span></a>` +
-  CATEGORIES.map(c => {
-    const items = PROJECTS.filter(pr => bucket(pr) === c.k);
-    if (!items.length) return '';            // an empty heading is just noise
-    return `<section class="cat">
-      <h3 class="cat-hd">${catIcon(c.k)}${esc(c.label)}</h3>
-      <div class="cat-list">` +
-      items.map(pr => `
-        <a class="repo" href="${repoUrl}/tree/main/${esc(pr.dir)}" target="_blank" rel="noopener"
-           data-tick title="${esc(pr.dir)}/">
-          <span class="rname">${esc(pr.name)}</span><span class="rdesc">${esc(pr.desc)}</span
-          ><span class="ar">&#8599;</span>
-        </a>`).join('') +
-      `</div></section>`;
-  }).join('');
+(async () => {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${GH_USER}/${GH_REPO}/contents/`);
+    if (!r.ok) throw new Error(r.status);
+    const dirs = (await r.json())
+      .filter(e => e.type === 'dir' && !e.name.startsWith('.') && !HIDDEN_DIRS.has(e.name))
+      .map(e => e.name);
+    if (!dirs.length) return;
+    const rank = d => { const i = PROJECT_ORDER.indexOf(d); return i === -1 ? 99 : i; };
+    drawProjects(dirs.sort((a, b) => rank(a) - rank(b) || a.localeCompare(b)));
+  } catch (e) { /* keep the fallback */ }
+})();
 
 document.getElementById('edu').innerHTML = EDU.map(e => `
   <div>${chip(e, e.t)}<span class="k">${esc(e.k)}</span
   ><span class="t">${e.t}</span><span class="d">${e.d}</span></div>`).join('');
 
-/* ---- sound + haptics ---- */
-let soundOn = true;
-try { soundOn = localStorage.getItem('sound') !== 'off'; } catch (e) {}
+/* ---- scroll reveal ---- */
+const revealIO = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); revealIO.unobserve(e.target); }
+}), { threshold: .1, rootMargin: '0px 0px -5% 0px' });
+document.querySelectorAll('.rv').forEach(n => revealIO.observe(n));
 
-const sndBtn = document.getElementById('snd');
-function paintSnd() {
-  sndBtn.classList.toggle('on', soundOn);
-  sndBtn.setAttribute('aria-pressed', String(soundOn));
-  sndBtn.innerHTML = soundOn ? '&#9834;' : '&#9835;';
-  sndBtn.style.opacity = soundOn ? '1' : '.45';
-}
-paintSnd();
+/* ---- London time, to the minute ---- */
+const lt = document.getElementById('lt');
+const tickClock = () => {
+  try { lt.textContent = new Intl.DateTimeFormat('en-GB', { hour:'2-digit', minute:'2-digit', timeZone:'Europe/London' }).format(new Date()); }
+  catch (e) { lt.textContent = ''; }
+};
+tickClock(); setInterval(tickClock, 30000);
 
-let actx = null;
-function tone(from, to, dur = .09, vol = .05) {
-  if (!soundOn) return;
-  try {
-    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
-    if (actx.state === 'suspended') actx.resume();
-    const t = actx.currentTime, o = actx.createOscillator(), g = actx.createGain();
-    o.type = 'sine';
-    o.frequency.setValueAtTime(from, t);
-    o.frequency.exponentialRampToValueAtTime(to, t + dur);
-    g.gain.setValueAtTime(.0001, t);
-    g.gain.exponentialRampToValueAtTime(vol, t + .01);
-    g.gain.exponentialRampToValueAtTime(.0001, t + dur);
-    o.connect(g).connect(actx.destination);
-    o.start(t); o.stop(t + dur + .02);
-  } catch (e) {}
-}
-
+/* ---- haptics ---- */
 // navigator.vibrate is Android only; iOS Safari ignores it
 const buzz = ms => { try { navigator.vibrate && navigator.vibrate(ms); } catch (e) {} };
 
 const fx = {
-  open:   () => { tone(420, 760, .10); buzz(12); },
-  close:  () => { tone(700, 380, .09, .04); buzz(7); },
-  tick:   () => { tone(900, 900, .035, .035); buzz(5); },
-  toggle: () => { tone(560, 880, .13, .05); buzz([8, 26, 12]); }
+  open:   () => buzz(12),
+  close:  () => buzz(7),
+  tick:   () => buzz(5),
+  toggle: () => buzz([8, 26, 12])
 };
 
 /* ---- interactions ---- */
 // Hover-dim only where there is a real pointer. On touch, pointerenter fires
 // on tap and pointerleave never does, which would leave every other row at 28%.
 if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
-  document.querySelectorAll('.list, .links, #repos').forEach(l => {
+  document.querySelectorAll('.list, .links').forEach(l => {
     l.addEventListener('pointerenter', () => l.classList.add('hovering'));
     l.addEventListener('pointerleave', () => l.classList.remove('hovering'));
   });
@@ -405,13 +429,6 @@ document.addEventListener('click', e => { if (e.target.closest('[data-tick]')) f
 addEventListener('resize', () => {
   const open = document.querySelector('.row.open .body');
   if (open) { open.style.maxHeight = 'none'; open.style.maxHeight = open.scrollHeight + 'px'; }
-});
-
-sndBtn.addEventListener('click', () => {
-  soundOn = !soundOn;
-  try { localStorage.setItem('sound', soundOn ? 'on' : 'off'); } catch (e) {}
-  paintSnd();
-  if (soundOn) fx.toggle(); else buzz(7);
 });
 
 const root = document.documentElement, themeBtn = document.getElementById('theme');

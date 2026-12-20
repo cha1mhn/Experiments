@@ -88,10 +88,9 @@ through to. Change those two values and the page follows.
 
 - Hovering a list dims the other rows; the hovered row slides and its year opens up
 - Click a company to expand. The plus turns to a minus over a half turn
-- Sound: short Web Audio tones on expand, collapse and outbound links. No audio
-  files. Header toggle, saved to `localStorage`
-- Haptics: `navigator.vibrate` on the same events, independent of the sound
-  toggle. Android Chrome only, iOS Safari has never supported it
+- Haptics: `navigator.vibrate` on expand, collapse, outbound links and the theme toggle.
+  Android Chrome only, iOS Safari has never supported it. The sound effects and their
+  toggle were removed from the site; `SOUND.md` is kept for reference.
 - Light/dark toggle, saved, follows the system by default, drives `theme-color`
 - All motion off under `prefers-reduced-motion`
 

@@ -6,8 +6,11 @@ name: Weekly portfolio projects sync
 # deploy. Run it by hand from the Actions tab any time.
 
 on:
-  schedule:
-    - cron: '32 7 * * 1'      # Mondays, 07:32 UTC
+  # Paused. The site now reads its project list live from GitHub in the visitor's
+  # browser, so there is no PROJECTS array for this job to edit and it would fail
+  # every Monday. Restore the schedule below if the site goes back to a static list.
+  # schedule:
+  #   - cron: '32 7 * * 1'    # Mondays, 07:32 UTC
   workflow_dispatch:
     inputs:
       dry_run:
