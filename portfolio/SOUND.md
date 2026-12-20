@@ -1,3 +1,6 @@
+> **Removed from the site.** The sound effects and the header toggle were taken out; only
+> the vibration remains. This document is kept for reference.
+
 # Sound and haptics
 
 Instructions for reproducing or extending the audio feedback on this site.
