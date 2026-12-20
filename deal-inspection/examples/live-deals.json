@@ -1,0 +1,1554 @@
+{
+ "deals": [
+  {
+   "id": "383753283259",
+   "name": "Baaz \u2013 Expansion",
+   "amount": 9000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "closedlost",
+   "stageLabel": "Closed Lost",
+   "stageOrder": 5,
+   "stageProbability": 0,
+   "closeDate": "2026-11-28",
+   "createdAt": "2026-10-28T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "marcus_reed",
+   "ownerName": "Marcus Reed",
+   "isClosed": true,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992129741",
+     "name": "Chitresh Parihar",
+     "email": null,
+     "jobTitle": "Founder & CEO",
+     "isPrimary": true
+    }
+   ],
+   "activities": [
+    {
+     "id": "439758479092",
+     "type": "email",
+     "timestamp": "2026-10-28T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Baaz proposal",
+     "body": null,
+     "contactIds": [
+      "624992129741"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439758494440",
+     "type": "email",
+     "timestamp": "2026-11-01T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Baaz proposal",
+     "body": null,
+     "contactIds": [
+      "624992129741"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439872418492",
+     "type": "call",
+     "timestamp": "2026-11-03T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Baaz check-in",
+     "body": null,
+     "contactIds": [
+      "624992129741"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439723090658",
+     "type": "email",
+     "timestamp": "2026-11-14T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Baaz following up",
+     "body": null,
+     "contactIds": [
+      "624992129741"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383753283259"
+  },
+  {
+   "id": "383330276087",
+   "name": "Numino Labs \u2013 Renewal",
+   "amount": 16000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "closedwon",
+   "stageLabel": "Closed Won",
+   "stageOrder": 5,
+   "stageProbability": 1,
+   "closeDate": "2026-12-01",
+   "createdAt": "2026-10-30T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "marcus_reed",
+   "ownerName": "Marcus Reed",
+   "isClosed": true,
+   "isWon": true,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992838385",
+     "name": "Alwyn Pereira",
+     "email": null,
+     "jobTitle": "CEO (Founder)",
+     "isPrimary": true
+    }
+   ],
+   "activities": [
+    {
+     "id": "439724750550",
+     "type": "email",
+     "timestamp": "2026-10-30T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Numino check-in",
+     "body": null,
+     "contactIds": [
+      "624992838385"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439758484212",
+     "type": "email",
+     "timestamp": "2026-11-16T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Numino renewal terms",
+     "body": null,
+     "contactIds": [
+      "624992838385"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439758494438",
+     "type": "email",
+     "timestamp": "2026-11-17T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Numino terms",
+     "body": null,
+     "contactIds": [
+      "624992838385"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439872417513",
+     "type": "meeting",
+     "timestamp": "2026-11-24T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Numino review",
+     "body": null,
+     "contactIds": [
+      "624992838385"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439756711611",
+     "type": "email",
+     "timestamp": "2026-11-25T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Numino signed",
+     "body": null,
+     "contactIds": [
+      "624992838385"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383330276087"
+  },
+  {
+   "id": "383778533093",
+   "name": "Volibits \u2013 Pilot",
+   "amount": 5000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "appointmentscheduled",
+   "stageLabel": "Appointment Scheduled",
+   "stageOrder": 0,
+   "stageProbability": 0.2,
+   "closeDate": "2027-02-28",
+   "createdAt": "2026-10-19T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "sofia_alvarez",
+   "ownerName": "Sofia Alvarez",
+   "isClosed": false,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992838387",
+     "name": "Kirtikumar Dhruv",
+     "email": null,
+     "jobTitle": "Chief Executive Officer",
+     "isPrimary": true
+    }
+   ],
+   "activities": [
+    {
+     "id": "439756706549",
+     "type": "email",
+     "timestamp": "2026-10-19T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Volibits step 1",
+     "body": null,
+     "contactIds": [
+      "624992838387"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439723090659",
+     "type": "call",
+     "timestamp": "2026-10-21T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Volibits cold call",
+     "body": null,
+     "contactIds": [
+      "624992838387"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439756706550",
+     "type": "email",
+     "timestamp": "2026-10-24T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Volibits step 2",
+     "body": null,
+     "contactIds": [
+      "624992838387"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439872427733",
+     "type": "email",
+     "timestamp": "2026-12-08T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Volibits step 3",
+     "body": null,
+     "contactIds": [
+      "624992838387"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439723090671",
+     "type": "meeting",
+     "timestamp": "2026-12-11T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Volibits scoping",
+     "body": null,
+     "contactIds": [
+      "624992838387"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383778533093"
+  },
+  {
+   "id": "383328109287",
+   "name": "Hubler \u2013 Starter Plan",
+   "amount": 7500,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "qualifiedtobuy",
+   "stageLabel": "Qualified To Buy",
+   "stageOrder": 1,
+   "stageProbability": 0.4,
+   "closeDate": "2027-02-05",
+   "createdAt": "2026-10-27T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "sofia_alvarez",
+   "ownerName": "Sofia Alvarez",
+   "isClosed": false,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992838382",
+     "name": "Vinay Agrrawal",
+     "email": null,
+     "jobTitle": "Founder",
+     "isPrimary": true
+    }
+   ],
+   "activities": [
+    {
+     "id": "439723090657",
+     "type": "email",
+     "timestamp": "2026-10-27T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Hubler intro",
+     "body": null,
+     "contactIds": [
+      "624992838382"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439872412389",
+     "type": "call",
+     "timestamp": "2026-12-03T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Hubler qualification",
+     "body": null,
+     "contactIds": [
+      "624992838382"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439723090633",
+     "type": "email",
+     "timestamp": "2026-12-04T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Hubler qualification",
+     "body": null,
+     "contactIds": [
+      "624992838382"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439756711610",
+     "type": "email",
+     "timestamp": "2026-12-05T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Hubler qualification",
+     "body": null,
+     "contactIds": [
+      "624992838382"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439756707521",
+     "type": "task",
+     "timestamp": "2026-12-21T15:00:00.000Z",
+     "direction": null,
+     "subject": "Hubler: book AE intro meeting",
+     "body": null,
+     "contactIds": [],
+     "ownerId": "sofia_alvarez",
+     "status": "NOT_STARTED"
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383328109287"
+  },
+  {
+   "id": "383328836315",
+   "name": "Zapro AI \u2013 Annual Subscription",
+   "amount": 22000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "closedwon",
+   "stageLabel": "Closed Won",
+   "stageOrder": 5,
+   "stageProbability": 1,
+   "closeDate": "2026-11-20",
+   "createdAt": "2026-11-05T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "dev_patel",
+   "ownerName": "Dev Patel",
+   "isClosed": true,
+   "isWon": true,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992129740",
+     "name": "Kafil Saleem",
+     "email": null,
+     "jobTitle": "Founder & CEO",
+     "isPrimary": true
+    },
+    {
+     "id": "624996439742",
+     "name": "Daniel Sagayaraj",
+     "email": null,
+     "jobTitle": "Co-Founder & CTO",
+     "isPrimary": false
+    }
+   ],
+   "activities": [
+    {
+     "id": "439756707520",
+     "type": "meeting",
+     "timestamp": "2026-11-05T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Zapro walkthrough",
+     "body": null,
+     "contactIds": [
+      "624996439742",
+      "624992129740"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439872432872",
+     "type": "email",
+     "timestamp": "2026-11-08T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Zapro walkthrough",
+     "body": null,
+     "contactIds": [
+      "624996439742"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439758484211",
+     "type": "email",
+     "timestamp": "2026-11-17T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Zapro signed",
+     "body": null,
+     "contactIds": [],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439756710649",
+     "type": "email",
+     "timestamp": "2026-11-18T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Zapro signed",
+     "body": null,
+     "contactIds": [
+      "624992129740"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439758485193",
+     "type": "email",
+     "timestamp": "2026-11-26T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Zapro contract signed",
+     "body": null,
+     "contactIds": [
+      "624996439742"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383328836315"
+  },
+  {
+   "id": "383336028900",
+   "name": "OperForce AI \u2013 Team Plan",
+   "amount": 14000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "presentationscheduled",
+   "stageLabel": "Presentation Scheduled",
+   "stageOrder": 2,
+   "stageProbability": 0.6,
+   "closeDate": "2027-01-30",
+   "createdAt": "2026-10-22T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "dev_patel",
+   "ownerName": "Dev Patel",
+   "isClosed": false,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624995721943",
+     "name": "Manisha Savale",
+     "email": null,
+     "jobTitle": "Co-Founder and Head of Engineering",
+     "isPrimary": true
+    }
+   ],
+   "activities": [
+    {
+     "id": "439758484210",
+     "type": "email",
+     "timestamp": "2026-10-22T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "OperForce demo recap",
+     "body": null,
+     "contactIds": [
+      "624995721943"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439872418493",
+     "type": "call",
+     "timestamp": "2026-10-23T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "OperForce trial check-in",
+     "body": null,
+     "contactIds": [
+      "624995721943"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439723095754",
+     "type": "email",
+     "timestamp": "2026-10-24T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: OperForce demo recap",
+     "body": null,
+     "contactIds": [
+      "624995721943"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439872417497",
+     "type": "email",
+     "timestamp": "2026-11-11T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "OperForce checking in",
+     "body": null,
+     "contactIds": [
+      "624995721943"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439724750546",
+     "type": "task",
+     "timestamp": "2026-12-07T15:00:00.000Z",
+     "direction": null,
+     "subject": "OperForce: re-engage after silence",
+     "body": null,
+     "contactIds": [],
+     "ownerId": "dev_patel",
+     "status": "NOT_STARTED"
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383336028900"
+  },
+  {
+   "id": "383330276086",
+   "name": "MarsDevs \u2013 Enterprise Rollout",
+   "amount": 55000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "decisionmakerboughtin",
+   "stageLabel": "Decision Maker Bought In",
+   "stageOrder": 3,
+   "stageProbability": 0.8,
+   "closeDate": "2027-02-20",
+   "createdAt": "2026-12-01T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "maya_chen",
+   "ownerName": "Maya Chen",
+   "isClosed": false,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992838384",
+     "name": "Vrushali S. K",
+     "email": null,
+     "jobTitle": "Co-Founder",
+     "isPrimary": true
+    },
+    {
+     "id": "624997152442",
+     "name": "Vishvajit Pathak",
+     "email": null,
+     "jobTitle": "Chief Executive Officer",
+     "isPrimary": false
+    }
+   ],
+   "activities": [
+    {
+     "id": "439758480063",
+     "type": "meeting",
+     "timestamp": "2026-12-01T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "MarsDevs exec briefing",
+     "body": null,
+     "contactIds": [
+      "624997152442",
+      "624992838384"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439723090632",
+     "type": "email",
+     "timestamp": "2026-12-02T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "MarsDevs exec recap",
+     "body": null,
+     "contactIds": [
+      "624997152442"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439723095748",
+     "type": "email",
+     "timestamp": "2026-12-03T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: MarsDevs recap",
+     "body": null,
+     "contactIds": [
+      "624997152442"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383330276086"
+  },
+  {
+   "id": "383779206894",
+   "name": "Cloudnaut \u2013 Platform License",
+   "amount": 36000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "contractsent",
+   "stageLabel": "Contract Sent",
+   "stageOrder": 4,
+   "stageProbability": 0.9,
+   "closeDate": "2027-01-10",
+   "createdAt": "2026-11-09T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "maya_chen",
+   "ownerName": "Maya Chen",
+   "isClosed": false,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992129744",
+     "name": "Sandeep AC",
+     "email": null,
+     "jobTitle": "Co-Founder",
+     "isPrimary": true
+    }
+   ],
+   "activities": [
+    {
+     "id": "439723090631",
+     "type": "email",
+     "timestamp": "2026-11-09T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Cloudnaut pricing",
+     "body": null,
+     "contactIds": [
+      "624992129744"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439872412400",
+     "type": "call",
+     "timestamp": "2026-11-10T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Cloudnaut pricing",
+     "body": null,
+     "contactIds": [
+      "624992129744"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439758498495",
+     "type": "email",
+     "timestamp": "2026-11-11T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Cloudnaut pricing",
+     "body": null,
+     "contactIds": [
+      "624992129744"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439866480325",
+     "type": "meeting",
+     "timestamp": "2026-12-14T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Cloudnaut legal review",
+     "body": null,
+     "contactIds": [
+      "624992129744"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439872412362",
+     "type": "email",
+     "timestamp": "2026-12-15T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Cloudnaut contract out",
+     "body": null,
+     "contactIds": [
+      "624992129744"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439758494436",
+     "type": "email",
+     "timestamp": "2026-12-16T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Cloudnaut contract",
+     "body": null,
+     "contactIds": [
+      "624992129744"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439724750558",
+     "type": "task",
+     "timestamp": "2026-12-18T15:00:00.000Z",
+     "direction": null,
+     "subject": "Cloudnaut: chase signature",
+     "body": null,
+     "contactIds": [],
+     "ownerId": "maya_chen",
+     "status": "COMPLETED"
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383779206894"
+  },
+  {
+   "id": "383331524312",
+   "name": "Tandemloop \u2013 Starter Plan",
+   "amount": 6000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "closedlost",
+   "stageLabel": "Closed Lost",
+   "stageOrder": 5,
+   "stageProbability": 0,
+   "closeDate": "2026-12-05",
+   "createdAt": "2026-11-05T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "dev_patel",
+   "ownerName": "Dev Patel",
+   "isClosed": true,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624996438747",
+     "name": "Sri Harsha",
+     "email": null,
+     "jobTitle": "Founder",
+     "isPrimary": true
+    },
+    {
+     "id": "624997869276",
+     "name": "Bahubali Magadum",
+     "email": null,
+     "jobTitle": "Founder | CTO",
+     "isPrimary": false
+    }
+   ],
+   "activities": [
+    {
+     "id": "439872417498",
+     "type": "email",
+     "timestamp": "2026-11-05T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Tandemloop final pricing",
+     "body": null,
+     "contactIds": [
+      "624997869276"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439758498499",
+     "type": "email",
+     "timestamp": "2026-11-08T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Tandemloop pricing",
+     "body": null,
+     "contactIds": [
+      "624997869276"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383331524312"
+  },
+  {
+   "id": "383336637118",
+   "name": "Paiteq \u2013 Implementation",
+   "amount": 18500,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "closedwon",
+   "stageLabel": "Closed Won",
+   "stageOrder": 5,
+   "stageProbability": 1,
+   "closeDate": "2026-12-10",
+   "createdAt": "2026-11-20T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "maya_chen",
+   "ownerName": "Maya Chen",
+   "isClosed": true,
+   "isWon": true,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992838386",
+     "name": "Ujjwal Bhardwaj",
+     "email": null,
+     "jobTitle": "Founder",
+     "isPrimary": true
+    },
+    {
+     "id": "624997869272",
+     "name": "Navin Sharma",
+     "email": null,
+     "jobTitle": "Chief Executive Officer",
+     "isPrimary": false
+    }
+   ],
+   "activities": [
+    {
+     "id": "439758480062",
+     "type": "call",
+     "timestamp": "2026-11-20T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Paiteq negotiation",
+     "body": null,
+     "contactIds": [
+      "624997869272"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439723095757",
+     "type": "email",
+     "timestamp": "2026-11-22T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Paiteq signed",
+     "body": null,
+     "contactIds": [
+      "624997869272"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439758488307",
+     "type": "email",
+     "timestamp": "2026-12-17T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Paiteq kickoff",
+     "body": null,
+     "contactIds": [],
+     "ownerId": "maya_chen",
+     "status": null
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383336637118"
+  },
+  {
+   "id": "383336637117",
+   "name": "Recotap \u2013 Expansion",
+   "amount": 30000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "contractsent",
+   "stageLabel": "Contract Sent",
+   "stageOrder": 4,
+   "stageProbability": 0.9,
+   "closeDate": "2026-12-31",
+   "createdAt": "2026-11-18T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "marcus_reed",
+   "ownerName": "Marcus Reed",
+   "isClosed": false,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992838353",
+     "name": "Ganesh Chithambalam A.S",
+     "email": null,
+     "jobTitle": "Founder & CEO",
+     "isPrimary": true
+    },
+    {
+     "id": "624994282189",
+     "name": "Arun Patre",
+     "email": null,
+     "jobTitle": "Co-Founder & Chief Growth Officer",
+     "isPrimary": false
+    }
+   ],
+   "activities": [
+    {
+     "id": "439724750532",
+     "type": "email",
+     "timestamp": "2026-11-18T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Recotap risk check",
+     "body": null,
+     "contactIds": [],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439723095755",
+     "type": "email",
+     "timestamp": "2026-11-20T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Recotap risk check",
+     "body": null,
+     "contactIds": [
+      "624994282189"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439872412382",
+     "type": "call",
+     "timestamp": "2026-12-10T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Recotap check-in",
+     "body": null,
+     "contactIds": [
+      "624994282189"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439756706525",
+     "type": "email",
+     "timestamp": "2026-12-12T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Recotap contract sent",
+     "body": null,
+     "contactIds": [
+      "624994282189"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439723095756",
+     "type": "email",
+     "timestamp": "2026-12-13T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Recotap contract",
+     "body": null,
+     "contactIds": [
+      "624992838353"
+     ],
+     "ownerId": "marcus_reed",
+     "status": null
+    },
+    {
+     "id": "439872417518",
+     "type": "task",
+     "timestamp": "2026-12-23T15:00:00.000Z",
+     "direction": null,
+     "subject": "Recotap: follow up on contract",
+     "body": null,
+     "contactIds": [],
+     "ownerId": "marcus_reed",
+     "status": "NOT_STARTED"
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383336637117"
+  },
+  {
+   "id": "383328711378",
+   "name": "Agnotic \u2013 Enterprise Rollout",
+   "amount": 42000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "decisionmakerboughtin",
+   "stageLabel": "Decision Maker Bought In",
+   "stageOrder": 3,
+   "stageProbability": 0.8,
+   "closeDate": "2027-01-15",
+   "createdAt": "2026-10-14T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "maya_chen",
+   "ownerName": "Maya Chen",
+   "isClosed": false,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992129753",
+     "name": "Vinay Kardile",
+     "email": null,
+     "jobTitle": "Founder & CEO",
+     "isPrimary": true
+    },
+    {
+     "id": "624992129755",
+     "name": "Gaurav Bagul",
+     "email": null,
+     "jobTitle": "Founder & CTO",
+     "isPrimary": false
+    }
+   ],
+   "activities": [
+    {
+     "id": "439758484205",
+     "type": "email",
+     "timestamp": "2026-10-14T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Intro: Agnotic rollout scope",
+     "body": null,
+     "contactIds": [
+      "624992129755"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439758485185",
+     "type": "call",
+     "timestamp": "2026-10-15T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Agnotic discovery",
+     "body": null,
+     "contactIds": [
+      "624992129753",
+      "624992129755"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439872432865",
+     "type": "email",
+     "timestamp": "2026-10-19T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Intro",
+     "body": null,
+     "contactIds": [
+      "624992129755"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439756706522",
+     "type": "email",
+     "timestamp": "2026-11-03T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Agnotic security follow-up",
+     "body": null,
+     "contactIds": [
+      "624992129755"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439756706543",
+     "type": "meeting",
+     "timestamp": "2026-11-04T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Agnotic security review",
+     "body": null,
+     "contactIds": [
+      "624992129755",
+      "624992129753"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439872424634",
+     "type": "email",
+     "timestamp": "2026-11-05T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Agnotic security",
+     "body": null,
+     "contactIds": [
+      "624992129755"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439872417492",
+     "type": "email",
+     "timestamp": "2026-12-09T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Agnotic DM signed off",
+     "body": null,
+     "contactIds": [
+      "624992129753"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439758494428",
+     "type": "email",
+     "timestamp": "2026-12-10T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Agnotic DM",
+     "body": null,
+     "contactIds": [
+      "624992129753"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439724753657",
+     "type": "email",
+     "timestamp": "2026-12-17T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Draft contract timeline",
+     "body": null,
+     "contactIds": [
+      "624992129755"
+     ],
+     "ownerId": "maya_chen",
+     "status": null
+    },
+    {
+     "id": "439872412383",
+     "type": "task",
+     "timestamp": "2026-12-22T15:00:00.000Z",
+     "direction": null,
+     "subject": "Agnotic: send contract draft",
+     "body": null,
+     "contactIds": [],
+     "ownerId": "maya_chen",
+     "status": "NOT_STARTED"
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383328711378"
+  },
+  {
+   "id": "383327990488",
+   "name": "ElasticDevs \u2013 Annual Subscription",
+   "amount": 24000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "presentationscheduled",
+   "stageLabel": "Presentation Scheduled",
+   "stageOrder": 2,
+   "stageProbability": 0.6,
+   "closeDate": "2027-01-25",
+   "createdAt": "2026-10-20T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "dev_patel",
+   "ownerName": "Dev Patel",
+   "isClosed": false,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992838383",
+     "name": "Shailesh Narayan",
+     "email": null,
+     "jobTitle": "Founder & CEO",
+     "isPrimary": true
+    },
+    {
+     "id": "624992838392",
+     "name": "Ayush Aman",
+     "email": null,
+     "jobTitle": "Co-Founder & CTO",
+     "isPrimary": false
+    },
+    {
+     "id": "624997152448",
+     "name": "Aditya Bharti",
+     "email": null,
+     "jobTitle": "Co-Founder",
+     "isPrimary": false
+    }
+   ],
+   "activities": [
+    {
+     "id": "439758488279",
+     "type": "email",
+     "timestamp": "2026-10-20T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "ElasticDevs proposal",
+     "body": null,
+     "contactIds": [
+      "624992838392"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439723090648",
+     "type": "call",
+     "timestamp": "2026-10-21T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "ElasticDevs intro",
+     "body": null,
+     "contactIds": [
+      "624992838392"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439723095740",
+     "type": "email",
+     "timestamp": "2026-10-24T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: ElasticDevs proposal",
+     "body": null,
+     "contactIds": [
+      "624992838392"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439872412359",
+     "type": "email",
+     "timestamp": "2026-11-12T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "ElasticDevs demo scheduled",
+     "body": null,
+     "contactIds": [
+      "624992838392"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439756710639",
+     "type": "email",
+     "timestamp": "2026-11-14T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: ElasticDevs demo",
+     "body": null,
+     "contactIds": [
+      "624992838392"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439723090649",
+     "type": "meeting",
+     "timestamp": "2026-11-18T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "ElasticDevs demo",
+     "body": null,
+     "contactIds": [
+      "624992838383",
+      "624992838392"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439756710640",
+     "type": "email",
+     "timestamp": "2026-11-21T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "ElasticDevs SSO reqs",
+     "body": null,
+     "contactIds": [
+      "624992838383"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383327990488"
+  },
+  {
+   "id": "383335907046",
+   "name": "Quash \u2013 Team License",
+   "amount": 15000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "qualifiedtobuy",
+   "stageLabel": "Qualified To Buy",
+   "stageOrder": 1,
+   "stageProbability": 0.4,
+   "closeDate": "2027-02-01",
+   "createdAt": "2026-11-05T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "dev_patel",
+   "ownerName": "Dev Patel",
+   "isClosed": false,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624985639671",
+     "name": "Ayush Shrivastava",
+     "email": null,
+     "jobTitle": "Founder & CEO",
+     "isPrimary": true
+    },
+    {
+     "id": "624994281188",
+     "name": "Prakhar Shakya",
+     "email": null,
+     "jobTitle": "Co-Founder",
+     "isPrimary": false
+    },
+    {
+     "id": "624997869274",
+     "name": "Ameer Hamza",
+     "email": null,
+     "jobTitle": "Co-Founder, Product & Design",
+     "isPrimary": false
+    }
+   ],
+   "activities": [
+    {
+     "id": "439758479085",
+     "type": "email",
+     "timestamp": "2026-11-05T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Handoff Quash",
+     "body": null,
+     "contactIds": [],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439872412381",
+     "type": "call",
+     "timestamp": "2026-11-07T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Quash discovery",
+     "body": null,
+     "contactIds": [
+      "624985639671"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439872432867",
+     "type": "email",
+     "timestamp": "2026-11-09T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Quash discovery",
+     "body": null,
+     "contactIds": [
+      "624985639671"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439723090652",
+     "type": "task",
+     "timestamp": "2026-11-13T15:00:00.000Z",
+     "direction": null,
+     "subject": "Quash: send seat pricing",
+     "body": null,
+     "contactIds": [],
+     "ownerId": "dev_patel",
+     "status": "COMPLETED"
+    },
+    {
+     "id": "439758485194",
+     "type": "email",
+     "timestamp": "2026-12-03T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Quash proposal",
+     "body": null,
+     "contactIds": [
+      "624985639671"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    },
+    {
+     "id": "439872427727",
+     "type": "email",
+     "timestamp": "2026-12-05T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Quash proposal",
+     "body": null,
+     "contactIds": [
+      "624985639671"
+     ],
+     "ownerId": "dev_patel",
+     "status": null
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383335907046"
+  },
+  {
+   "id": "383753156302",
+   "name": "Rayabhari \u2013 Platform Pilot",
+   "amount": 8000,
+   "currency": "USD",
+   "pipeline": "default",
+   "stage": "appointmentscheduled",
+   "stageLabel": "Appointment Scheduled",
+   "stageOrder": 0,
+   "stageProbability": 0.2,
+   "closeDate": "2027-02-15",
+   "createdAt": "2026-10-13T15:00:00.000Z",
+   "stageEnteredAt": null,
+   "ownerId": "sofia_alvarez",
+   "ownerName": "Sofia Alvarez",
+   "isClosed": false,
+   "isWon": false,
+   "closeDateHistory": [],
+   "stageHistory": [],
+   "contacts": [
+    {
+     "id": "624992129747",
+     "name": "Ameya Pai",
+     "email": null,
+     "jobTitle": "Co-Founder",
+     "isPrimary": true
+    },
+    {
+     "id": "624992838393",
+     "name": "Yogesh GM",
+     "email": null,
+     "jobTitle": "Managing Director",
+     "isPrimary": false
+    },
+    {
+     "id": "624996439741",
+     "name": "Gajendra Bangalore",
+     "email": null,
+     "jobTitle": "Director Of Sales Marketing",
+     "isPrimary": false
+    }
+   ],
+   "activities": [
+    {
+     "id": "439756706523",
+     "type": "email",
+     "timestamp": "2026-10-13T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Rayabhari: first outreach",
+     "body": null,
+     "contactIds": [
+      "624992838393"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439758488303",
+     "type": "call",
+     "timestamp": "2026-10-14T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Rayabhari cold call",
+     "body": null,
+     "contactIds": [
+      "624992838393"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439758497525",
+     "type": "email",
+     "timestamp": "2026-10-15T15:00:00.000Z",
+     "direction": "inbound",
+     "subject": "Re: Rayabhari",
+     "body": null,
+     "contactIds": [
+      "624992838393"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    },
+    {
+     "id": "439756706524",
+     "type": "email",
+     "timestamp": "2026-10-16T15:00:00.000Z",
+     "direction": "outbound",
+     "subject": "Rayabhari: follow-up #2",
+     "body": null,
+     "contactIds": [
+      "624992838393"
+     ],
+     "ownerId": "sofia_alvarez",
+     "status": null
+    }
+   ],
+   "url": "https://app.hubspot.com/contacts/248389285/record/0-3/383753156302"
+  }
+ ]
+}
