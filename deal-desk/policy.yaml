@@ -1,0 +1,21 @@
+policy_version: "2026-q4.1"
+
+# Fallback approvers. An active user with the same approval_role overrides these.
+role_emails:
+  finance_controller: "finance-lead@company.com"
+  legal_counsel: "legal@company.com"
+
+# Operators: gte, in, intersects. A rule uses either `all` or `any`.
+rules:
+  - id: stacked_discount_and_terms
+    when:
+      all:
+        - { field: blended_discount_pct, gte: 15 }
+        - { field: payment_terms, in: ["net_60", "net_90"] }
+    require_approvers: ["finance_controller"]
+
+  - id: custom_legal_language
+    when:
+      any:
+        - { field: non_standard_clauses, intersects: ["custom_indemnity", "uncapped_liability"] }
+    require_approvers: ["legal_counsel"]

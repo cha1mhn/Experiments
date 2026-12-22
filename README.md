@@ -3,6 +3,10 @@ Claude Testing Environment - Connected to Claude Opus
 
 ## Projects
 
+### [Deal-Desk Approval Engine](./deal-desk/)
+Rules-as-code quote approvals between a custom CPQ, Microsoft Teams and HubSpot.
+FastAPI on Vercel, Postgres on Supabase.
+
 ### [Forecast Variance Explainer](./forecast-variance-explainer/)
 Explains the week-on-week move in a sales forecast deal by deal — what was
 added, won, slipped or shrank — in a note a VP can read on Monday. The
